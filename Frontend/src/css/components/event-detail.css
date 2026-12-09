@@ -1,0 +1,120 @@
+// Event Details Page Component
+// Next Madagascar - Two area layout (image left, info right)
+
+.event-detail-section {
+    padding: 2rem 0;
+}
+
+.event-detail-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .event-detail-area {
+        grid-template-columns: 1fr;
+    }
+}
+
+.event-image-large {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.event-detail-right h1 {
+    color: var(--olive);
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.event-detail-right .categoria {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    background: var(--cyan);
+    color: var(--olive);
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.event-detail-right .meta-eventos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.event-detail-right .meta-eventos span {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+.event-detail-right .meta-eventos .data-evento {
+    color: var(--olive);
+    font-weight: 600;
+}
+
+// Info completa
+.informacoes-completas {
+    margin-top: 2rem;
+}
+
+.informacoes-completas h3 {
+    color: var(--olive);
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--olive);
+}
+
+.informacoes-completos p {
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.informacoes-completos .info-linha {
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+
+.informacoes-completos .info-label {
+    font-weight: 600;
+    color: var(--olive);
+    width: 40%;
+}
+
+.informacoes-completos .info-value {
+    color: #333;
+}
+
+// Botão de inscrição
+.btn-inscricao {
+    width: 100%;
+    padding: 1rem;
+    background: var(--olive);
+    border: none;
+    color: var(--bone);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 0;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-inscricao:hover {
+    background: #3F4325;
+    transform: translateY(-2px);
+}
+
+.btn-inscricao:focus {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+}

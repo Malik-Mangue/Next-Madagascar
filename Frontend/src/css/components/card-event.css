@@ -1,0 +1,108 @@
+// Event Card Component
+// Next Madagascar - Netflix-style card with hover effects
+
+.card-event {
+    background: var(--bone);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    margin: 0.5rem 0;
+}
+
+.card-event:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border: 1px solid var(--cyan);
+}
+
+.card-event-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-event:hover .card-event-image {
+    transform: scale(1.05);
+}
+
+.card-event-content {
+    padding: 0.75rem 1rem;
+}
+
+.card-event-content .nome-evento {
+    color: var(--olive);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-event-content .info-evento {
+    font-size: 0.7rem;
+    color: #555;
+    margin-bottom: 0.25rem;
+}
+
+.card-event-content .localizacao {
+    display: flex;
+    align-items: center;
+    color: #666;
+    font-size: 0.7rem;
+}
+
+.card-event-content .localizacao i {
+    margin-right: 4px;
+    color: var(--cyan);
+}
+
+.card-event .preco {
+    font-weight: 600;
+    color: var(--olive);
+    font-size: 0.8rem;
+}
+
+// Favorite button on card
+.fav-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 28px;
+    height: 28px;
+    background: var(--bone);
+    border: 2px solid var(--olive);
+    border-radius: 50%;
+    color: var(--olive);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fav-btn:hover {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+.fav-btn.active {
+    background: var(--olive);
+    color: #EEE7D7;
+}
+
+// Price badge
+.preco-badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    background: var(--cyan);
+    color: var(--olive);
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}

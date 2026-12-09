@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Madagascar - Área Administrativa</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
+        <div class="container">
+            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="users.html">Usuários</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Eventos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área Administrativa -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    
+                    <!-- Área Simples -->
+                    <div class="admin-simples">
+                        <h1>Painel Administrativo</h1>
+                        
+                        <p>Bem-vindo à área administrativa do Next Madagascar. Aqui você pode gerenciar usuários, eventos e categorias da plataforma.</p>
+                        
+                        <!-- Gestão de Usuários -->
+                        <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
+                            <h2>Gestão de Usuários</h2>
+                            <div class="gestao-usuarios">
+                                <div class="form-group">
+                                    <label>Buscar usuário</label>
+                                    <input type="text" class="form-control" placeholder="Nome ou e-mail">
+                                </div>
+                                <button class="btn btn-primary btn-sm" style="width: 100%; margin: 0.5rem 0;">Listar Usuários</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Gestão de Categorias -->
+                        <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
+                            <h2>Gestão de Categorias</h2>
+                            <div class="gestao-categorias">
+                                <div class="form-group">
+                                    <label>Nova Categoria</label>
+                                    <input type="text" class="form-control" placeholder="Nome da categoria">
+                                </div>
+                                <button class="btn btn-outline-primary btn-sm" style="width: 100%; margin: 0.5rem 0;">Adicionar Categoria</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Moderação de Eventos -->
+                        <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
+                            <h2>Moderação de Eventos</h2>
+                            <div class="mod-eventos">
+                                <button class="btn btn-editar btn-sm" style="width: 100%; margin: 0.25rem 0;">Eventos Pendentes</button>
+                                <button class="btn btn-rejeitar btn-sm" style="width: 100%; margin: 0.25rem 0;">Denúncias</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Gestão de Denúncias -->
+                        <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
+                            <h2>Gestão de Denúncias</h2>
+                            <div class="gestao-denuncias">
+                                <div class="denuncia">
+                                    <div class="titulo">Evento spam reportado</div>
+                                    <div class="status">Pendente</div>
+                                </div>
+                                <div class="denuncia">
+                                    <div class="titulo">Conteúdo inadequado</div>
+                                    <div class="status">Aprovado</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Consulta de Logs -->
+                        <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px; max-height: 400px; overflow-y: auto;">
+                            <h2>Consulta de Logs</h2>
+                            <div class="logs-consulta" id="logs-consulta">
+                                <div class="log-entry">
+                                    <span class="log-modulo">sistema</span>
+                                    <span class="log-acao">Login bem-sucedido</span>
+                                    <span class="log-timestamp">10 min atrás</span>
+                                </div>
+                                <div class="log-entry">
+                                    <span class="log-modulo">api</span>
+                                    <span class="log-acao">Criação de evento</span>
+                                    <span class="log-timestamp">20 min atrás</span>
+                                </div>
+                                <div class="log-entry">
+                                    <span class="log-modulo">sistema</span>
+                                    <span class="log-acao">Atualização de perfil</span>
+                                    <span class="log-timestamp">1 hora atrás</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
+        <div class="container small">
+            <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

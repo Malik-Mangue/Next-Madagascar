@@ -1,0 +1,77 @@
+// Navigation Component Styles
+// Next Madagascar - Clean Code & Color Palette: Olive #4F5330, Bone #EEE7D7, Cyan #A7D8E8
+
+.navbar-next {
+    background: var(--olive);
+    padding: 0.75rem 1rem;
+}
+
+.navbar-brand-next {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--bone) !important;
+}
+
+.nav-link-next {
+    color: var(--bone) !important;
+    font-size: 0.9rem;
+    margin-right: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link-next:hover {
+    color: var(--cyan) !important;
+}
+
+.btn-login-next {
+    background: var(--bone);
+    border: 2px solid var(--olive);
+    color: var(--olive);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.btn-login-next:hover {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+.btn-cadastrar-next {
+    background: var(--olive);
+    border: 2px solid var(--olive);
+    color: var(--bone);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-cadastrar-next:hover {
+    background: var(--olive-dark, #3F4325);
+    transform: translateY(-1px);
+}
+
+// Mobile nav toggle
+.mobile-nav-trigger {
+    color: var(--bone);
+    font-size: 1.5rem;
+}
+
+// Active state
+.nav-link-next.active {
+    color: var(--cyan) !important;
+    position: relative;
+}
+
+.nav-link-next.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--cyan);
+}

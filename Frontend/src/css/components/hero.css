@@ -1,0 +1,97 @@
+// Hero Section Component
+// Next Madagascar - Inspiration: Netflix visual discovery
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero-banner {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+// Hero content overlay
+.hero-content {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 2rem;
+    background: linear-gradient(to top, rgba(79, 83, 48, 0.8), rgba(79, 83, 48, 0.4));
+    color: var(--bone);
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--bone);
+}
+
+.hero-content p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: var(--bone);
+    opacity: 0.9;
+}
+
+.hero-content .btn-primary {
+    background: var(--olive);
+    border-color: var(--olive);
+    color: var(--bone);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-content .btn-primary:hover {
+    background: #3F4325;
+    transform: translateY(-2px);
+}
+
+// Hero info panel (top right)
+.hero-info {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(238, 231, 215, 0.85);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(167, 216, 232, 0.3);
+}
+
+.hero-info span {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.25rem;
+}
+
+.hero-info .data-destaque {
+    font-weight: 700;
+    color: var(--olive);
+    font-size: 1.1rem;
+}
+
+// Badges de categoria
+.badge-categoria {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    background: var(--cyan);
+    color: var(--olive);
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}

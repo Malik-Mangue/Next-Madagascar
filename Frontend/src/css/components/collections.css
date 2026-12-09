@@ -1,0 +1,114 @@
+// Horizontal Collections Component
+// Next Madagascar - Netflix-style horizontal navigation
+
+.collections-section {
+    padding: 2rem 0;
+}
+
+.collection-section {
+    margin-bottom: 2rem;
+}
+
+.collection-section h3 {
+    color: var(--olive);
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--olive);
+}
+
+// Desktop: arrow navigation
+.collection-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: var(--bone);
+    border: 2px solid var(--olive);
+    border-radius: 50%;
+    color: var(--olive);
+    text-align: center;
+    line-height: 38px;
+    z-index: 10;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: -20px;
+}
+
+.collection-arrow:hover {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+// Mobile: swipeable cards
+.card-event {
+    background: var(--bone);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 0 0.5rem;
+}
+
+.card-event:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card-event-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-event:hover .card-event-image {
+    transform: scale(1.05);
+}
+
+.card-event-content {
+    padding: 1rem;
+}
+
+.card-event-content h4 {
+    color: var(--olive);
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.card-event-content p {
+    font-size: 0.75rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.card-event-content .info-eventos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+}
+
+.card-event-content .info-eventos span {
+    font-size: 0.75rem;
+    color: var(--olive);
+}
+
+.collection-no-scroll {
+    overflow-x: hidden;
+    padding-bottom: 1rem;
+}
+
+// Mobile specific
+@media (max-width: 768px) {
+    .card-event {
+        flex: 0 0 auto;
+        width: 150px;
+        margin: 0 0.75rem;
+    }
+    
+    .collection-arrow {
+        display: none;
+    }
+}

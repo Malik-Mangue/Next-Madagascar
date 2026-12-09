@@ -10,65 +10,217 @@
     <link rel="icon" href="public/favicon.ico">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark" style="background: #4F5330;">
-            <div class="container">
-                <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="#inicio">Início</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#pesquisa">Pesquisa</a>
-                        </li>
-                        <li class="nav-item">
-                            <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Login</button>
-                        </li>
-                        <li class="nav-item">
-                            <button class="btn btn-primary rounded-pill" style="background:#4F5330; border-color:#4F5330;">Cadastrar</button>
-                        </li>
-                    </ul>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
+        <div class="container">
+            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#eventos">Eventos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pesquisa">Pesquisa</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Login</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-primary rounded-pill" style="background:#4F5330; border-color:#4F5330;">Cadastrar</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Página Inicial -->
+    <section id="inicio" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="hero-section">
+                        <div class="hero-banner">
+                            <img src="public/img/evento-destaque.jpg" alt="Evento em destaque" class="hero-image">
+                            <div class="hero-content">
+                                <h1>Evento em Desteque</h1>
+                                <p>Descrição curta do evento</p>
+                                <a href="#" class="btn btn-primary">Ver evento</a>
+                                <a href="#" class="btn btn-outline-light">Guardar</a>
+                            </div>
+                            <div class="hero-info">
+                                <span class="data-destaque">15 de Dezembro</span>
+                                <span>Hora: 20:00</span>
+                                <span>Preço: Gratuito</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </nav>
-    </header>
+        </div>
+    </section>
 
-    <main>
-        <section id="inicio" class="hero-section">
-            <div class="hero-banner">
-                <img src="public/img/evento-destaque.jpg" alt="Evento em destaque" class="hero-image">
-                <div class="hero-content">
-                    <h1>Evento em Destaque</h1>
-                    <p>Descrição curta do evento</p>
-                    <a href="#" class="btn btn-primary">Ver evento</a>
-                    <a href="#" class="btn btn-outline-light">Guardar</a>
-                </div>
-                <div class="hero-info">
-                    <span>Data</span>
-                    <span>Hora</span>
-                    <span>Preço</span>
+    <!-- Coleções Horizontais -->
+    <section id="eventos" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 style="color: var(--olive); text-transform: uppercase; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--olive);">Eventos em Destaque</h2>
+                    <div class="collections-section">
+                        
+                        <!-- Eventos em destaque -->
+                        <div class="collection-section">
+                            <h3>Eventos em destaque</h3>
+                            <div class="collection-wrapper" aria-label="Carrossel de eventos em destaque">
+                                <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                <div class="collection-scroll">
+                                    <!-- Cards de eventos -->
+                                    <div class="card-event">
+                                        <img src="public/img/evento1.jpg" alt="Evento 1" class="card-event-image">
+                                        <div class="card-event-content">
+                                            <div class="nome-evento">Festival de Música</div>
+                                            <div class="info-evento">
+                                                <span>Maputo • 15 Dez</span>
+                                                <span class="preco-badge">Pago</span>
+                                            </div>
+                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                        </div>
+                                    </div>
+                                    <div class="card-event">
+                                        <img src="public/img/evento2.jpg" alt="Evento 2" class="card-event-image">
+                                        <div class="card-event-content">
+                                            <div class="nome-evento">Workshop Design</div>
+                                            <div class="info-evento">
+                                                <span>Maputo • 20 Dez</span>
+                                                <span class="preco-badge">Gratuito</span>
+                                            </div>
+                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
+                            </div>
+                        </div>
+
+                        <!-- A acontecer em breve -->
+                        <div class="collection-section">
+                            <h3>A acontecer em breve</h3>
+                            <div class="collection-wrapper" aria-label="Carrossel de eventos futuros">
+                                <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                <div class="collection-scroll">
+                                    <div class="card-event">
+                                        <img src="public/img/evento3.jpg" alt="Evento 3" class="card-event-image">
+                                        <div class="card-event-content">
+                                            <div class="nome-evento">Formação em Marketing</div>
+                                            <div class="info-evento">
+                                                <span>Maputo • 25 Dez</span>
+                                                <span class="preco-badge">Pago</span>
+                                            </div>
+                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                        </div>
+                                    </div>
+                                    <div class="card-event">
+                                        <img src="public/img/evento4.jpg" alt="Evento 4" class="card-event-image">
+                                        <div class="card-event-content">
+                                            <div class="nome-evento">Feira de Artesanato</div>
+                                            <div class="info-evento">
+                                                <span>Maputo • 30 Dez</span>
+                                                <span class="preco-badge">Gratuito</span>
+                                            </div>
+                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="pesquisa" class="py-5">
-            <div class="container">
-                <h2>Pesquisa de Eventos</h2>
-                <!-- Filtros e pesquisa -->
+    <!-- Pesquisa e Filtros -->
+    <section id="pesquisa" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 style="color: var(--olive); text-transform: uppercase; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--olive);">Pesquisa e Filtros</h2>
+                    
+                    <!-- Formulário de filtros -->
+                    <div class="search-section">
+                        <form class="search-form" role="form">
+                            <div class="form-group-filtro">
+                                <label for="provincia">Província</label>
+                                <select id="provincia" class="form-select">
+                                    <option value="">Todas províncias</option>
+                                    <option value="Maputo">Maputo</option>
+                                    <option value="Nampula">Nampula</option>
+                                    <option value="Matola">Matola</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group-filtro">
+                                <label for="categoria">Categoria</label>
+                                <select id="categoria" class="form-select">
+                                    <option value="">Todas categorias</option>
+                                    <option value="Música">Música</option>
+                                    <option value="Desporto">Desporto</option>
+                                    <option value="Cultura">Cultura</option>
+                                    <option value="Formação">Formação</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group-filtro">
+                                <label for="gratuito">Gratuito ou pago</label>
+                                <select id="gratuito" class="form-select">
+                                    <option value="">Todos</option>
+                                    <option value="gratuito">Gratuito</option>
+                                    <option value="pago">Pago</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group-filtro">
+                                <label for="ordenacao">Ordenar por</label>
+                                <select id="ordenacao" class="form-select">
+                                    <option value="proximidade">Proximidade temporal</option>
+                                    <option value="data">Data de criação</option>
+                                    <option value="popularidade">Popularidade</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Aplicar filtros</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Resultados -->
+                    <div class="row" id="resultados-eventos">
+                        <!-- Cards serão inseridos por JS -->
+                    </div>
+                    
+                    <div id="resultado-vazio" class="resultado-vazios" style="display: none;">
+                        Nenhum evento encontrado com os filtros aplicados.
+                        <button class="btn btn-outline-primary" onclick="limparFiltros()">Limpar filtros</button>
+                    </div>
+                </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <footer>
+    <!-- Rodapé -->
+    <footer class="py-4" style="background: var(--olive); color: var(--bone);">
         <div class="container">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="https://code.jquery.com-3.7.1.min.js"></script>
     <script src="src/js/main.js"></script>
 </body>

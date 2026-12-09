@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Madagascar - Área do Participante</title>
+    <link rel="stylesheet" href="../css/participant.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
+        <div class="container">
+            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="event-detail.html">Eventos</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Perfil</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área do Participante -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    
+                    <!-- Perfil -->
+                    <div class="card-perfil">
+                        <h2>Meu Perfil</h2>
+                        <div class="perfil-info">
+                            <p><span class="label">Nome:</span> Maria Silva</p>
+                            <p><span class="label">E-mail:</span> maria.silva@email.mz</p>
+                            <p><span class="label">Tipo de conta:</span> Participante</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Favoritos -->
+                    <div>
+                        <h3>Meus Favoritos</h3>
+                        <div class="favoritos-vazios" id="favoritos-vazios">
+                            Ainda não tem eventos favoritos.
+                        </div>
+                        <ul class="favoritos-lista" id="favoritos-lista">
+                            <!-- Cards serão inseridos por JS -->
+                        </ul>
+                    </div>
+                    
+                    <!-- Histórico de Inscrições -->
+                    <div>
+                        <h3>Histórico de Inscrições</h3>
+                        <div class="historico-inscricao" id="historico-inscricao">
+                            <div class="historico-vazia">Não há inscrições anteriores.</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Processo de Inscrição -->
+                    <div class="processo-inscricao">
+                        <div class="passo-atual">Inscrição em progresso</div>
+                        <div class="passo">
+                            <span class="passo-label">Selecionar evento</span>
+                            <span>•</span>
+                        </div>
+                        <div class="passo">
+                            <span class="passo-label">Preencher dados</span>
+                            <span>•</span>
+                        </div>
+                        <div class="passo">
+                            <span class="passo-label">Confirmar pagamento</span>
+                            <span>•</span>
+                        </div>
+                        <div class="passo">
+                            <span class="passo-label">Receber bilhete</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Seleção de Pagamento -->
+                    <div class="selecao-pagamento">
+                        <h4>Meio de Pagamento</h4>
+                        
+                        <div class="meio-pagamento">
+                            <label>
+                                <input type="radio" name="pagamento" value="mpesa"> M-Pesa
+                            </label>
+                        </div>
+                        
+                        <div class="meio-pagamento">
+                            <label>
+                                <input type="radio" name="pagamento" value="emola"> e-Mola
+                            </label>
+                        </div>
+                        
+                        <div class="meio-pagamento">
+                            <label>
+                                <input type="radio" name="pagamento" value="banco"> Conta Bancária
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Estado do Pagamento -->
+                    <div class="estado-pagamento" id="estado-pagamento" style="display: none;">
+                        Pagamento aprovado! Seu bilhete será emitido em instantes.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
+        <div class="container small">
+            <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

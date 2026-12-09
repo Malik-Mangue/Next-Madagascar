@@ -1,0 +1,155 @@
+// Admin Area Styles
+// Next Madagascar - Área administrativa (simples e profissional)
+
+.admin-section {
+    padding: 2rem 0;
+}
+
+.table-admin {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    background: var(--bone);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.table-admin th {
+    background: var(--olive);
+    color: var(--bone);
+    padding: 0.75rem 1rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.table-admin td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.table-admin tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.table-admin tbody tr:hover {
+    background: #e9ecef;
+}
+
+// Gestão de usuários
+.gestao-usuarios .form-group {
+    margin-bottom: 1rem;
+}
+
+.gestao-usuarios label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.gestao-usuarios input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    background: var(--bone);
+}
+
+// Gestão de categorias
+.gestao-categorias-admin input {
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+// Moderação de eventos
+.mod-eventos .card-evento {
+    margin-bottom: 1rem;
+}
+
+.mod-eventos .btn-mod {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.mod-eventos .btn-publicar {
+    background: var(--cyan);
+    color: var(--olive);
+}
+
+.mod-eventos .btn-rejeitar {
+    background: #ffe;
+    color: #cc0000;
+}
+
+// Gestão de denúncias
+.gestao-denuncias .denuncia {
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    background: var(--bone);
+    border-radius: 4px;
+    border-left: 3px solid var(--olive);
+}
+
+.gestao-denuncias .denuncia .titulo {
+    font-weight: 600;
+    color: var(--olive);
+}
+
+.gestao-denuncias .denuncia .status {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-top: 0.25rem;
+}
+
+// Consulta de logs
+.logs-consulta {
+    max-height: 400px;
+    overflow-y: auto;
+    background: #f8f9fa;
+    border-radius: 4px;
+    padding: 1rem;
+    font-family: monospace;
+    font-size: 0.75rem;
+}
+
+.logs-consulta .log-entry {
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.logs-consulta .log-acao {
+    color: var(--olive);
+}
+
+.logs-consulta .log-modulo {
+    color: var(--cyan);
+}
+
+.logs-consulta .log-timestamp {
+    color: #666;
+    font-size: 0.8rem;
+}
+
+// Área simples (regra da documentação)
+.admin-simples {
+    max-width: 800px;
+}
+
+.admin-simples h1,
+.admin-simples h2 {
+    color: var(--olive);
+    margin-bottom: 1.5rem;
+}
+
+.admin-simples p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}

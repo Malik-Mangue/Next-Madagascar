@@ -1,0 +1,101 @@
+// Search and Filters Component
+// Next Madagascar - Filters combináveis
+
+.search-section {
+    background: var(--bone);
+    padding: 1.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.search-form {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-group-filtro {
+    margin-bottom: 1rem;
+}
+
+.form-group-filtro label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.form-group-filtro select,
+.form-group-filtro input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    background: var(--bone);
+    color: #333;
+}
+
+.form-group-filtro select:focus,
+.form-group-filtro input:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 2px var(--cyan-light);
+}
+
+// Filtros combináveis .filtro-chip {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--cyan);
+    color: var(--olive);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    margin: 0.25rem;
+    margin-bottom: 0.25rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.filtro-chip:hover {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+.filtro-chip.ativo {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+// Estados de inscrição
+.estado-inscricao {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    background: var(--olive);
+    color: var(--bone);
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.estado-livre {
+    background: var(--cyan);
+    color: var(--olive);
+}
+
+// Resultados vazios
+.resultados-vazios {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+}
+
+// Ordenação
+.ordenacao {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ordenacao select {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+}

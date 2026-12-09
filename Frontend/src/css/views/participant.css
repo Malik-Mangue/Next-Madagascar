@@ -1,0 +1,133 @@
+// Participant Area Styles
+// Next Madagascar - Área do participante
+
+.participant-section {
+    padding: 2rem 0;
+}
+
+.card-perfil {
+    background: var(--bone);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid #eee;
+}
+
+.card-perfil h2 {
+    color: var(--olive);
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--olive);
+}
+
+.perfil-info {
+    margin-top: 1rem;
+}
+
+.perfil-info p {
+    margin-bottom: 0.5rem;
+}
+
+.perfil-info .label {
+    font-weight: 600;
+    color: var(--olive);
+}
+
+// Favoritos
+.favoritos-vazios {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+}
+
+.favoritos-lista {
+    margin-top: 1rem;
+}
+
+.favoritos-lista .card-event {
+    margin: 0.5rem 0;
+}
+
+// Histórico de inscrições
+.historico-inscricoes {
+    margin-top: 2rem;
+}
+
+.historico-vazia {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
+
+// Processo de inscrição
+.processo-inscricao {
+    background: var(--bone);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.processo-inscricao .passo-atual {
+    color: var(--olive);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.processo-inscricao .passo {
+    margin-bottom: 0.5rem;
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.processo-inscricao .passo-label {
+    font-weight: 600;
+    color: var(--olive);
+}
+
+// Seleção de pagamento
+.selecao-pagamento {
+    margin-top: 2rem;
+}
+
+.meio-pagamento {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.meio-pagamento h4 {
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.meio-pagamento label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.meio-pagamento input[type="radio"] {
+    margin-right: 0.5rem;
+}
+
+// Estado do pagamento
+.estado-pagamento {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.estado-pagamento.aprovado {
+    background: #d4edda;
+    color: #155724;
+}
+
+.estado-pagamento.pendente {
+    background: #fff3cd;
+    color: #856404;
+}

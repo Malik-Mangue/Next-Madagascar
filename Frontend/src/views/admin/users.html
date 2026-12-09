@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Madagascar - Gestão de Usuários</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
+        <div class="container">
+            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.html">Painel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Eventos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="users.html">Usuários</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gestão de Usuários -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2>Gestão de Usuários</h2>
+                    
+                    <div class="table-admin">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Tipo</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Maria Silva</td>
+                                <td>maria@email.mz</td>
+                                <td>Participante</td>
+                                <td>
+                                    <button class="btn btn-link btn-sm">Editar</button>
+                                    <button class="btn btn-link btn-sm text-danger">Remover</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>João Pedro</td>
+                                <td>joao@email.mz</td>
+                                <td>Organizador</td>
+                                <td>
+                                    <button class="btn btn-link btn-sm">Editar</button>
+                                    <button class="btn btn-link btn-sm text-danger">Remover</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <button class="btn btn-primary">Novo Usuário</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
+        <div class="container small">
+            <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

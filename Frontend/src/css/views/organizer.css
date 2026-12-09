@@ -1,0 +1,227 @@
+// Organizer Area Styles
+// Next Madagascar - Área do organizador
+
+.organizer-section {
+    padding: 2rem 0;
+}
+
+.card-evento {
+    background: var(--bone);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #eee;
+}
+
+.card-evento h3 {
+    color: var(--olive);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-evento .meta {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+// Formulário de criação de evento
+.form-criar-evento {
+    max-width: 1200px;
+}
+
+.form-section {
+    margin-bottom: 2rem;
+}
+
+.form-section h3 {
+    color: var(--olive);
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--olive);
+}
+
+// Informações gerais
+.info-geral {
+    margin-bottom: 1.5rem;
+}
+
+.info-geral label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.info-geral input,
+.info-geral select,
+.info-geral textarea {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    background: var(--bone);
+    resize: vertical;
+}
+
+// Data e horário
+.data-horario {
+    margin-top: 1rem;
+}
+
+.data-horario label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.data-horario input {
+    width: 48%;
+    padding: 0.5rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    float: left;
+}
+
+.data-horario input:nth-child(2) {
+    margin-left: 4%;
+}
+
+// Localização
+.localizacao {
+    margin-top: 1rem;
+}
+
+.localizacao label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.localizacao select {
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+// Inscrição
+.inscricao-form label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.inscricao-form input,
+.inscricao-form select,
+.inscricao-form textarea {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    background: var(--bone);
+    margin-bottom: 0.5rem;
+    resize: vertical;
+}
+
+// Bilhetes
+.bilhete-form {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+}
+
+.bilhete-form h4 {
+    color: var(--olive);
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+}
+
+.bilhete-form .campo-bilhete {
+    margin-bottom: 0.75rem;
+}
+
+.bilhete-form .campo-bilhete label {
+    display: block;
+    font-size: 0.8rem;
+    color: #555;
+    margin-bottom: 0.25rem;
+}
+
+.bilhete-form .campo-bilhete input,
+.bilhete-form .campo-bilhete select {
+    width: 100%;
+    padding: 0.4rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+// Gestão de categorias
+.gestao-categorias .form-group {
+    margin-bottom: 1rem;
+}
+
+.gestao-categorias input {
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+// Moderação de eventos
+.moderacao-eventos .btn-acao {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    margin: 0.25rem;
+}
+
+.moderacao-eventos .btn-editar {
+    background: var(--cyan);
+    color: var(--olive);
+}
+
+.moderacao-eventos .btn-excluir {
+    background: #ffdada;
+    color: #cc0000;
+}
+
+// Acompanhamento de vendas
+.acompanhamento-vendas {
+    margin-top: 2rem;
+}
+
+.acompanhamento-vendas .venda {
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    background: var(--bone);
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.acompanhamento-vendas .venda .cliente {
+    font-weight: 600;
+    color: var(--olive);
+}
+
+.acompanhamento-vendas .venda .valor {
+    color: var(--olive);
+    font-weight: 600;
+}

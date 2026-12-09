@@ -1,0 +1,111 @@
+// Authentication Page Styles
+// Next Madagascar - Página de autenticação minimalista
+
+.auth-section max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--bone);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.auth-section h2 {
+    color: var(--olive);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--olive);
+}
+
+.auth-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.auth-card .next-identity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.auth-card .next-identity span {
+    font-size: 2rem;
+    color: var(--olive);
+    margin: 0 0.5rem;
+}
+
+.auth-card .google-btn {
+    width: 100%;
+    padding: 0.875rem;
+    background: var(--bone);
+    border: 2px solid var(--olive);
+    border-radius: 4px;
+    color: var(--olive);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.auth-card .google-btn:hover {
+    background: var(--olive);
+    color: var(--bone);
+}
+
+.auth-card .separador {
+    height: 1px;
+    background: #ddd;
+    margin: 1rem 0;
+}
+
+.auth-card .campo-e-mail {
+    margin-bottom: 1rem;
+}
+
+.auth-card .campo-e-mail label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.25rem;
+}
+
+.auth-card .campo-e-mail input {
+    width: 100%;
+    padding: 0.6rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+
+}
+
+.auth-card .opcoes {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.auth-card .opcoes .criar-conta {
+    font-size: 0.8rem;
+    color: var(--olive);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.auth-card .opcoes .entrar {
+    font-size: 0.8rem;
+    color: #555;
+    text-decoration: underline;
+}
+
+// Responsivo
+@media (max-width: 480px) {
+    .auth-section {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+}

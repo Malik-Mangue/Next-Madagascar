@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Madagascar - Área do Organizador</title>
+    <link rel="stylesheet" href="../css/organizer.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
+        <div class="container">
+            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="create-event.html">Criar Evento</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Minha Conta</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área do Organizador -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    
+                    <!-- Minhas Eventos -->
+                    <div class="organizer-section">
+                        <h2>Meus Eventos</h2>
+                        <div class="row" id="meus-eventos">
+                            <!-- Cards de eventos serão inseridos por JS -->
+                        </div>
+                        
+                        <div id="nenhum-eventos" style="display: none; text-align: center; color: #666;">
+                            Ainda não tem eventos cadastrados.
+                        </div>
+                    </div>
+                    
+                    <!-- Formulário de Criação de Evento -->
+                    <div class="organizer-section">
+                        <h2>Criar Novo Evento</h2>
+                        
+                        <form class="form-criar-evento" id="form-criar-evento">
+                            
+                            <!-- Informações Gerais -->
+                            <div class="form-section">
+                                <h3>Informações Gerais</h3>
+                                
+                                <div class="info-geral">
+                                    <label for="titulo">Título do Evento</label>
+                                    <input type="text" id="titulo" class="form-control" placeholder="Nome do evento">
+                                </div>
+                                
+                                <div class="info-geral">
+                                    <label for="descricao">Descrição</label>
+                                    <textarea id="descricao" class="form-control" rows="3" placeholder="Descrição do evento"></textarea>
+                                </div>
+                                
+                                <div class="info-geral">
+                                    <label for="categoria">Categoria</label>
+                                    <select id="categoria" class="form-select">
+                                        <option value="">Selecione uma categoria</option>
+                                        <option value="Música">Música</option>
+                                        <option value="Desporto">Desporto</option>
+                                        <option value="Cultura">Cultura</option>
+                                        <option value="Formação">Formação</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <!-- Data e Horário -->
+                            <div class="form-section">
+                                <h3>Data e Horário</h3>
+                                
+                                <div class="data-horario">
+                                    <label for="data-inicio">Data de Início</label>
+                                    <input type="date" id="data-inicio" class="form-control">
+                                    
+                                    <label for="data-fim">Data de Fim</label>
+                                    <input type="date" id="data-fim" class="form-control">
+                                </div>
+                                
+                                <div class="data-horario">
+                                    <label for="hora-inicio">Hora de Início</label>
+                                    <input type="time" id="hora-inicio" class="form-control">
+                                    
+                                    <label for="hora-fim">Hora de Fim</label>
+                                    <input type="time" id="hora-fim" class="form-control">
+                                </div>
+                            </div>
+                            
+                            <!-- Localização -->
+                            <div class="form-section">
+                                <h3>Localização</h3>
+                                
+                                <div class="localizacao">
+                                    <label for="provincia">Província</label>
+                                    <select id="provincia" class="form-select">
+                                        <option value="">Selecione a província</option>
+                                        <option value="Maputo">Maputo</option>
+                                        <option value="Nampula">Nampula</option>
+                                        <option value="Matola">Matola</option>
+                                    </select>
+                                    
+                                    <label for="cidade">Cidade ou Distrito</label>
+                                    <input type="text" id="cidade" class="form-control" placeholder="Cidade">
+                                    
+                                    <label for="bairro">Bairro</label>
+                                    <input type="text" id="bairro" class="form-control" placeholder="Bairro">
+                                    
+                                    <label for="local">Local do Evento</label>
+                                    <input type="text" id="local" class="form-control" placeholder="Ex: Centro de Convenções">
+                                </div>
+                            </div>
+                            
+                            <!-- Inscrição -->
+                            <div class="form-section">
+                                <h3>Inscrição</h3>
+                                
+                                <div>
+                                    <label>Evento gratuito ou pago</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="tipo-evento" id="gratuito" value="gratuito" checked>
+                                        <label class="form-check-label" for="gratuito">Gratuito</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="tipo-evento" id="pago" value="pago">
+                                        <label class="form-check-label" for="pago">Pago</label>
+                                    </div>
+                                </div>
+                                
+                                <label for="periodo-inscricao">Período de Inscrição</label>
+                                <input type="text" id="periodo-inscricao" class="form-control" placeholder="Ex: De 01/11 a 15/12">
+                            </div>
+                            
+                            <!-- Bilhetes -->
+                            <div class="form-section">
+                                <h3>Bilhetes</h3>
+                                
+                                <div id="bilhetes-container">
+                                    <div class="bilhete-form">
+                                        <h4>Adicionar Novo Bilhete</h4>
+                                        
+                                        <div class="campo-bilhete">
+                                            <label>Nome do Bilhete</label>
+                                            <input type="text" placeholder="Ex: Bilhete Geral">
+                                        </div>
+                                        
+                                        <label>Tipo</label>
+                                        <select class="form-select form-select-sm">
+                                            <option value="Inteira">Inteira</option>
+                                            <option value="Meia">Meia</option>
+                                        </select>
+                                        
+                                        <label>Lote</label>
+                                        <input type="text" placeholder="Ex: Lote Inicial">
+                                        
+                                        <label>Preço</label>
+                                        <input type="number" placeholder="0.00">
+                                        
+                                        <label>Quantidade</label>
+                                        <input type="number" placeholder="100">
+                                        
+                                        <label>Disponibilidade</label>
+                                        <input type="number" placeholder="100">
+                                        
+                                        <label>Prazo de Venda</label>
+                                        <input type="text" placeholder="Até 15/12">
+                                    </div>
+                                </div>
+                                
+                                <button type="button" class="btn btn-link" onclick="adicionarBilhete()">Adicionar Outro Bilhete</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
+        <div class="container small">
+            <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
