@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Next Madagascar - Plataforma de Eventos Moçambique</title>
     <link rel="stylesheet" href="src/css/main.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.2.0/swiper-bundle.min.css">
     <link rel="icon" href="public/favicon.ico">
 </head>
 <body>
@@ -65,67 +67,121 @@
                         <!-- Eventos em destaque -->
                         <div class="collection-section">
                             <h3>Eventos em destaque</h3>
-                            <div class="collection-wrapper" aria-label="Carrossel de eventos em destaque">
-                                <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
-                                <div class="collection-scroll">
-                                    <!-- Cards de eventos -->
-                                    <div class="card-event">
-                                        <img src="public/img/evento1.jpg" alt="Evento 1" class="card-event-image">
-                                        <div class="card-event-content">
-                                            <div class="nome-evento">Festival de Música</div>
-                                            <div class="info-evento">
-                                                <span>Maputo • 15 Dez</span>
-                                                <span class="preco-badge">Pago</span>
+                            <!-- Swiper -->
+                            <div class="swiper collections-swiper">
+                                <!-- Slides -->
+                                <div class="swiper-wrapper">
+                                    <!-- Slide 1 -->
+                                    <div class="swiper-slide">
+                                        <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                        <div class="collection-scroll">
+                                            <!-- Cards de eventos -->
+                                            <div class="card-event">
+                                                <img src="public/img/evento1.jpg" alt="Evento 1" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Festival de Música</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 15 Dez</span>
+                                                        <span class="preco-badge">Pago</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
                                             </div>
-                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                            <div class="card-event">
+                                                <img src="public/img/evento2.jpg" alt="Evento 2" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Workshop Design</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 20 Dez</span>
+                                                        <span class="preco-badge">Gratuito</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
+                                            </div>
                                         </div>
+                                        <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
                                     </div>
-                                    <div class="card-event">
-                                        <img src="public/img/evento2.jpg" alt="Evento 2" class="card-event-image">
-                                        <div class="card-event-content">
-                                            <div class="nome-evento">Workshop Design</div>
-                                            <div class="info-evento">
-                                                <span>Maputo • 20 Dez</span>
-                                                <span class="preco-badge">Gratuito</span>
+                                    <!-- Slide 2 -->
+                                    <div class="swiper-slide">
+                                        <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                        <div class="collection-scroll">
+                                            <div class="card-event">
+                                                <img src="public/img/evento3.jpg" alt="Evento 3" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Formação em Marketing</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 25 Dez</span>
+                                                        <span class="preco-badge">Pago</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
                                             </div>
-                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                            <div class="card-event">
+                                                <img src="public/img/evento4.jpg" alt="Evento 4" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Feira de Artesanato</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 30 Dez</span>
+                                                        <span class="preco-badge">Gratuito</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
+                                            </div>
                                         </div>
+                                        <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
                                     </div>
                                 </div>
-                                <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
+                                <!-- Navegação -->
+                                <div class="swiper-button-next"></div>
+                                <div class="swiper-button-prev"></div>
                             </div>
                         </div>
 
                         <!-- A acontecer em breve -->
                         <div class="collection-section">
                             <h3>A acontecer em breve</h3>
-                            <div class="collection-wrapper" aria-label="Carrossel de eventos futuros">
-                                <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
-                                <div class="collection-scroll">
-                                    <div class="card-event">
-                                        <img src="public/img/evento3.jpg" alt="Evento 3" class="card-event-image">
-                                        <div class="card-event-content">
-                                            <div class="nome-evento">Formação em Marketing</div>
-                                            <div class="info-evento">
-                                                <span>Maputo • 25 Dez</span>
-                                                <span class="preco-badge">Pago</span>
+                            <!-- Swiper -->
+                            <div class="swiper collections-swiper">
+                                <!-- Slides -->
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                        <div class="collection-scroll">
+                                            <div class="card-event">
+                                                <img src="public/img/evento3.jpg" alt="Evento 3" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Formação em Marketing</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 25 Dez</span>
+                                                        <span class="preco-badge">Pago</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
                                             </div>
-                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
                                         </div>
+                                        <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
                                     </div>
-                                    <div class="card-event">
-                                        <img src="public/img/evento4.jpg" alt="Evento 4" class="card-event-image">
-                                        <div class="card-event-content">
-                                            <div class="nome-evento">Feira de Artesanato</div>
-                                            <div class="info-evento">
-                                                <span>Maputo • 30 Dez</span>
-                                                <span class="preco-badge">Gratuito</span>
+                                    <div class="swiper-slide">
+                                        <div class="collection-arrow collection-arrow-prev" onclick="scrollCollection(-1, this)">←</div>
+                                        <div class="collection-scroll">
+                                            <div class="card-event">
+                                                <img src="public/img/evento4.jpg" alt="Evento 4" class="card-event-image">
+                                                <div class="card-event-content">
+                                                    <div class="nome-evento">Feira de Artesanato</div>
+                                                    <div class="info-evento">
+                                                        <span>Maputo • 30 Dez</span>
+                                                        <span class="preco-badge">Gratuito</span>
+                                                    </div>
+                                                    <button class="fav-btn" aria-label="Guardar evento">★</button>
+                                                </div>
                                             </div>
-                                            <button class="fav-btn" aria-label="Guardar evento">★</button>
                                         </div>
+                                        <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
                                     </div>
                                 </div>
-                                <div class="collection-arrow collection-arrow-next" onclick="scrollCollection(1, this)">→</div>
+                                <!-- Navegação -->
+                                <div class="swiper-button-next"></div>
+                                <div class="swiper-button-prev"></div>
                             </div>
                         </div>
                     </div>
@@ -210,5 +266,7 @@
 
     <!-- Scripts -->
     <script src="src/js/main.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.2.0/swiper-bundle.min.js"></script>
 </body>
 </html>

@@ -244,14 +244,134 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Efeito: Menu que muda ao fazer scroll
+    // ==== Inicializar Swiper (apenas se não houver reduced-motion) ====
+    if (!prefersReducedMotion.matches) {
+        // Inicializar Swiper apenas quando o DOM estiver pronto e os elementos existirem
+        setTimeout(() => {
+            // Swiper para coleções horizontais (se existir o elemento .collections-swiper)
+            const collectionsSwiper = document.querySelector('.collections-swiper');
+            if (collectionsSwiper && typeof Swiper !== 'undefined') {
+                new Swiper('.collections-swiper', {
+                    loop: true,
+                    spaceBetween: 16,
+                    slidesPerView: 'auto',
+                    centerSlides: true,
+                    effect: 'coverflow',
+                    coverflow: {
+                        rotate: 50,
+                        stretch: 0,
+                        depth: 100,
+                        modifier: 1,
+                        slideShadows: false,
+                    },
+                    navigation: {
+                        nextEl: '.swiper-button-next',
+                        prevEl: '.swiper-button-prev',
+                    },
+                    grabCursor: true,
+                });
+            }
+
+            // Swiper para banner (se existir o elemento .banner-swiper)
+            const bannerSwiper = document.querySelector('.banner-swiper');
+            if (bannerSwiper && typeof Swiper !== 'undefined') {
+                new Swiper('.banner-swiper', {
+                    loop: true,
+                    effect: 'fade',
+                    autoplay: {
+                        delay: 5000,
+                        disableOnInteraction: false,
+                    },
+                    speed: 600,
+                });
+            }
+        }, 500);
+    }
+});
+
+    // ==== Swiper (carrossel banner e coleções) ====
+    // Apenas inicializar se não houver prefers-reduced-motion
+    if (!prefersReducedMotion.matches) {
+        // Swiper para banner do hero
+        const bannerSwiper = new Swiper('.banner-swiper', {
+            // Loop
+            loop: true,
+            // Efeitos
+            effect: 'fade',
+            // Navegação
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            // Auto play
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            // Velocidade
+            speed: 600,
+        });
+
+        // Swiper para coleções horizontais
+        const collectionsSwiper = new Swiper('.collections-swiper', {
+            // Loop
+            loop: true,
+            // Espaço entre elementos
+            spaceBetween: 16,
+            // Slides por viewport
+            slidesPerView: 'auto',
+            // Centrar slides
+            centerSlides: true,
+            // Efeito coverflow
+            effect: 'coverflow',
+            // Coverflow parameters
+            coverflow: {
+                rotate: 50,
+                stretch: 0,
+                depth: 100,
+                modifier: 1,
+                slideShadows: false,
+            },
+            // Navegação
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            // Rolagem
+            grabCursor: true,
+        });
+    }
+
+    // ==== AOS (Animações on Scroll) ====
+    // Apenas inicializar se não houver prefers-reduced-motion
+    if (!prefersReducedMotion.matches) {
+        // Verificar se AOS está disponível
+        if (typeof AOS !== 'undefined') {
+            AOS.init({
+                duration: 400,
+                once: true,
+                easing: 'ease-out-quart',
+            });
+        }
+    }
+
+    // ==== Inicializar efeitos existentes ====
+    // NProgress
+    if (typeof NProgress !== 'undefined') {
+        NProgress.set(0.2);
+        NProgress.start();
+    }
+
+    // Efeitos da Fase 2
+    window.nextMadagascarEfeitos.reinitNProgress();
+
+    // Menu que muda ao fazer scroll
     const navbar = document.querySelector('.navbar-next');
     if (navbar) {
         let lastScroll = 0;
         window.addEventListener('scroll', () => {
             const currentScroll = window.pageYOffset;
             
-            // Mudar cor do menu ao fazer scroll
             if (currentScroll > 100) {
                 navbar.classList.add('navbar-scrolled');
             } else {
@@ -262,7 +382,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Efeito: Indicador deslizante entre abas/itens ativos
+    // Indicador deslizante
     const indicador = document.querySelector('.indicador-deslizante');
     if (indicador) {
         const atualizarIndicador = (elementoAtivo) => {
@@ -270,13 +390,11 @@ document.addEventListener('DOMContentLoaded', () => {
             indicador.style.left = rect.left + rect.width / 2 - 10 + 'px';
         };
         
-        // Inicializar indicador
         const primeiroItem = document.querySelector('.nav-link-next');
         if (primeiroItem) {
             atualizarIndicador(primeiroItem);
         }
         
-        // Atualizar ao clicar
         document.querySelectorAll('.nav-link-next').forEach(link => {
             link.addEventListener('click', () => {
                 setTimeout(() => {
@@ -286,7 +404,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Efeito: Cartões em cascata ao fazer scroll
+    // Cartões em cascata ao fazer scroll
     const observerOptions = {
         threshold: 0.1,
         rootMargin: '0px 0px -50px 0px'
@@ -307,7 +425,7 @@ document.addEventListener('DOMContentLoaded', () => {
         cardObserver.observe(card);
     });
 
-    // Efeito: Entrada do texto do banner
+    // Entrada do texto do banner
     const bannerTexto = document.querySelector('.hero-content');
     if (bannerTexto) {
         bannerTexto.style.animation = 'banner-texto 0.8s ease-out forwards';
