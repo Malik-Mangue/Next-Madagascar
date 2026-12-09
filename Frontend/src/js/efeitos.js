@@ -76,7 +76,7 @@
 
         // Máscara para período (M02 - impedir datas invertidas)
         $('input[data-mask="period"]').mask('M99/M99', {
-            onIncomplete: function(input, old, new) {
+            onIncomplete: function(input, oldValue, newValue) {
                 // Bloquear datas invertidas (M02 > M12)
                 if (input.charAt(0) !== null && parseInt(input.charAt(0)) > 1) {
                     this.unmask();

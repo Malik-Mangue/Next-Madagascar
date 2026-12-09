@@ -1,6 +1,6 @@
 // Main JavaScript - Next Madagascar Platform
 // Dados em memória para primeira fase (sem backend)
-// All jQuery - no vanilla JS
+// Convertido para JavaScript nativo - sem dependência obrigatória de jQuery
 
 // Estrutura centralizada de dados
 const database = {
@@ -12,8 +12,8 @@ const database = {
       "titulo": "Festival Internacional de Música",
       "descricao": "Festival que reúne artistas nacionais e internacionais com apresentações ao vivo, workshops e networking.",
       "categoria": "Música",
-      "dataInicio": "2024-12-15",
-      "dataFim": "2024-12-17",
+      "dataInicio": "2026-12-15",
+      "dataFim": "2026-12-17",
       "horaInicio": "20:00",
       "horaFim": "23:00",
       "localizacao": "Maputo, Mozambique",
@@ -54,8 +54,8 @@ const database = {
       "titulo": "Workshop de Design UX",
       "descricao": "Workshop prático de design de experiência do usuário com metodologias modernas.",
       "categoria": "Formação",
-      "dataInicio": "2024-12-20",
-      "dataFim": "2024-12-20",
+      "dataInicio": "2026-12-20",
+      "dataFim": "2026-12-20",
       "horaInicio": "09:00",
       "horaFim": "18:00",
       "localizacao": "Matola, Mozambique",
@@ -86,8 +86,8 @@ const database = {
       "titulo": "Copa Moçâmbia de Futebol",
       "descricao": "Torneo de futebol entre equipes locais com transmissão ao vivo e área de alimentação.",
       "categoria": "Desporto",
-      "dataInicio": "2024-12-25",
-      "dataFim": "2024-12-25",
+      "dataInicio": "2026-12-25",
+      "dataFim": "2026-12-25",
       "horaInicio": "14:00",
       "horaFim": "18:00",
       "localizacao": "Estádio do Maxaquene, Maputo",
@@ -119,8 +119,8 @@ const database = {
       "titulo": "Feira de Artesanato Moçambicano",
       "descricao": "Mostra e venda de artesanato tradicional moçambicano com artistas locais.",
       "categoria": "Cultura",
-      "dataInicio": "2024-12-28",
-      "dataFim": "2024-12-30",
+      "dataInicio": "2026-12-28",
+      "dataFim": "2026-12-30",
       "horaInicio": "10:00",
       "horaFim": "18:00",
       "localizacao": "Parque da Costa do Sol, Maputo",
@@ -153,8 +153,8 @@ const database = {
       "titulo": "Encontro de Empreendedores",
       "descricao": "Networking e conferências sobre empreendedorismo em Moçambique com palestrantes convidadas.",
       "categoria": "Formação",
-      "dataInicio": "2025-01-10",
-      "dataFim": "2025-01-11",
+      "dataInicio": "2027-01-10",
+      "dataFim": "2027-01-11",
       "horaInicio": "09:00",
       "horaFim": "17:00",
       "localizacao": "Centro de Convenções, Maputo",
@@ -236,9 +236,9 @@ const database = {
   ]
 };
 
-// Utilitários - jQuery version
+// Utilitários - JavaScript nativo
 function uuidv4() {
-    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/, function(c) {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
         const r = Math.random() * 16 | 0;
         const v = (c === 'x') ? r : (r & 0x3 | 0x8);
         return v.toString(16);
@@ -434,8 +434,8 @@ window.nextMadagascar = {
     criarNotificacao
 };
 
-// Inicialização quando DOM estiver pronto - jQuery only
-$(document).ready(() => {
+// Inicialização quando DOM estiver pronto - JavaScript nativo
+document.addEventListener('DOMContentLoaded', () => {
     console.log('Next Madagascar - Frontend inicializado');
     console.log('Dados em memória carregados:', Object.keys(database).length, 'categorias');
 
@@ -445,27 +445,38 @@ $(document).ready(() => {
         NProgress.start();
     }
 
-    // Verificar prefers-reduced-motion e desabilitar efeitos pesados se necessário
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if (prefersReducedMotion.matches) {
-        // Desabilitar animações e efeitos pesados
-        $('body').addClass('reduced-motion');
-    }
+    // Calcular disponibilidade inicial a partir dos lotes
+function calcularDisponibilidadeInicial(evento) {
+    if (!evento.lotes || evento.lotes.length === 0) return 0;
+    return evento.lotes.reduce((total, lote) => total + lote.disponibilidade, 0);
+}
+
+// Aplicar cálculo de disponibilidade aos eventos
+database.eventos.forEach(evento => {
+    evento.inscricoes.disponivel = calcularDisponibilidadeInicial(evento);
+});
+
+// Verificar prefers-reduced-motion e desabilitar efeitos pesados se necessário
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (prefersReducedMotion.matches) {
+    // Desabilitar animações e efeitos pesados
+    document.body.classList.add('reduced-motion');
+}
 
     // Event listener para mudanças na preferência
     prefersReducedMotion.addListener(media => {
         if (media.matches) {
-            $('body').addClass('reduced-motion');
+            document.body.classList.add('reduced-motion');
         } else {
-            $('body').removeClass('reduced-motion');
+            document.body.classList.remove('reduced-motion');
         }
     });
 
     // ==== Inicializar Swiper (apenas se não houver reduced-motion) ====
     if (!prefersReducedMotion.matches) {
         // Swiper para coleções horizontais (se existir o elemento .collections-swiper)
-        const collectionsSwiper = $('.collections-swiper');
-        if (collectionsSwiper.length && typeof Swiper !== 'undefined') {
+        const collectionsSwiper = document.querySelector('.collections-swiper');
+        if (collectionsSwiper && typeof Swiper !== 'undefined') {
             new Swiper('.collections-swiper', {
                 loop: true,
                 spaceBetween: 16,
@@ -488,8 +499,8 @@ $(document).ready(() => {
         }
 
         // Swiper para banner (se existir o elemento .banner-swiper)
-        const bannerSwiper = $('.banner-swiper');
-        if (bannerSwiper.length && typeof Swiper !== 'undefined') {
+        const bannerSwiper = document.querySelector('.banner-swiper');
+        if (bannerSwiper && typeof Swiper !== 'undefined') {
             new Swiper('.banner-swiper', {
                 loop: true,
                 effect: 'fade',
@@ -523,76 +534,94 @@ $(document).ready(() => {
     }
 
     // Efeitos da Fase 2
-    window.nextMadagascarEfeitos.reinitNProgress();
+    if (window.nextMadagascarEfeitos && typeof window.nextMadagascarEfeitos.reinitNProgress === 'function') {
+        window.nextMadagascarEfeitos.reinitNProgress();
+    }
 
-    // Menu que muda ao fazer scroll
-    const navbar = $('.navbar-next');
-    if (navbar.length) {
+    // Menu que muda ao fazer scroll - JavaScript nativo
+    const navbar = document.querySelector('.navbar-next');
+    if (navbar) {
         let lastScroll = 0;
-        $(window).scroll(() => {
-            const currentScroll = $(window).pageYOffset();
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
             
             if (currentScroll > 100) {
-                navbar.addClass('navbar-scrolled');
+                navbar.classList.add('navbar-scrolled');
             } else {
-                navbar.removeClass('navbar-scrolled');
+                navbar.classList.remove('navbar-scrolled');
             }
             
             lastScroll = currentScroll;
         });
     }
 
-    // Indicador deslizante
-    const indicador = $('.indicador-deslizante');
-    if (indicador.length) {
+    // Indicador deslizante - JavaScript nativo
+    const indicador = document.querySelector('.indicador-deslizante');
+    if (indicador) {
         const atualizarIndicador = (elementoAtivo) => {
-            const rect = elementoAtivo.get(0).getBoundingClientRect();
-            indicador.css('left', rect.left + rect.width / 2 - 10 + 'px');
+            if (!elementoAtivo) return;
+            const rect = elementoAtivo.getBoundingClientRect();
+            indicador.style.left = rect.left + rect.width / 2 - 10 + 'px';
         };
         
-        const primeiroItem = $('.nav-link-next');
-        if (primeiroItem.length) {
+        const primeiroItem = document.querySelector('.nav-link-next');
+        if (primeiroItem) {
             atualizarIndicador(primeiroItem);
         }
         
-        $('.nav-link-next').on('click', () => {
-            setTimeout(() => {
-                atualizarIndicador($('.nav-link-next.active'));
-            }, 100);
+        document.querySelectorAll('.nav-link-next').forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(() => {
+                    // Atualizar indicador para o item ativo
+                    const activeItem = document.querySelector('.nav-link-next.active');
+                    atualizarIndicador(activeItem);
+                }, 100);
+            });
         });
     }
 
-    // Cartões em cascata ao fazer scroll
+    // Cartões em cascata ao fazer scroll - JavaScript nativo
     const observerOptions = {
         threshold: 0.1,
         rootMargin: '0px 0px -50px 0px'
     };
 
-    const cardObserver = new IntersectionObserver((entries) => {
+    // IntersectionObserver com fallback para browsers antigos
+let cardObserver;
+if (typeof IntersectionObserver !== 'undefined') {
+    cardObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry, index) => {
             if (entry.isIntersecting) {
                 setTimeout(() => {
-                    $(entry.target).addClass('card-entrada');
+                    entry.target.classList.add('card-entrada');
                 }, index * 100);
                 cardObserver.unobserve(entry.target);
             }
         });
     }, observerOptions);
+}
 
-    $('.card-event').each((i, card) => {
+if (cardObserver) {
+    document.querySelectorAll('.card-event').forEach(card => {
         cardObserver.observe(card);
     });
+} else {
+    // Fallback: adicionar classe imediatamente sem animação
+    document.querySelectorAll('.card-event').forEach(card => {
+        card.classList.add('card-entrada');
+    });
+}
 
-    // Entrada do texto do banner
-    const bannerTexto = $('.hero-content');
-    if (bannerTexto.length) {
-        bannerTexto.css('animation', 'banner-texto 0.8s ease-out forwards');
+    // Entrada do texto do banner - JavaScript nativo
+    const bannerTexto = document.querySelector('.hero-content');
+    if (bannerTexto) {
+        bannerTexto.style.animation = 'banner-texto 0.8s ease-out forwards';
     }
 });
 
 // ==== Swiper (carrossel banner e coleções) ====
 // Apenas inicializar se não houver prefers-reduced-motion
-if (typeof Swiper !== 'undefined' && !$('body').hasClass('reduced-motion')) {
+if (typeof Swiper !== 'undefined' && !document.body.classList.contains('reduced-motion')) {
     // Swiper para banner do hero
     new Swiper('.banner-swiper', {
         // Loop
@@ -645,7 +674,7 @@ if (typeof Swiper !== 'undefined' && !$('body').hasClass('reduced-motion')) {
 
 // ==== AOS (Animações on Scroll) ====
 // Apenas inicializar se não houver prefers-reduced-motion
-if (typeof AOS !== 'undefined' && !$('body').hasClass('reduced-motion')) {
+if (typeof AOS !== 'undefined' && !document.body.classList.contains('reduced-motion')) {
     AOS.init({
         duration: 400,
         once: true,
