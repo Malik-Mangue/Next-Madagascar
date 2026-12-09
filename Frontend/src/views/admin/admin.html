@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Next Madagascar - Área Administrativa</title>
     <link rel="stylesheet" href="../css/admin.css">
+    <!-- FullCalendar CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index-calendar.min.css">
 </head>
 <body>
 
@@ -23,6 +25,9 @@
                     </li>
                     <li class="nav-item-next">
                         <a class="nav-link-next" href="events.html">Eventos</a>
+                    </li>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="calendar.html">Calendário</a>
                     </li>
                 </ul>
             </div>
@@ -117,6 +122,12 @@
         </div>
     </section>
 
+    <!-- Calendário de Eventos -->
+    <div class="admin-simples">
+        <h2>Calendário de Eventos</h2>
+        <div id="fullcalendar"></div>
+    </div>
+
     <footer class="footer-next">
         <div class="container-small">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
@@ -124,5 +135,34 @@
     </footer>
 
     <script src="../js/main.js"></script>
+    <!-- Fullcalendar JS -->
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index-calendar.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var calendarEl = document.getElementById('fullcalendar');
+            if (!calendarEl) return;
+            
+            // Obter eventos da base de dados em memória (se disponível)
+            var eventos = window.nextMadagascar ? window.nextMadagascar.database.eventos : [];
+            
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth',
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,listWeek'
+                },
+                events: eventos.map(function(evento) {
+                    return {
+                        title: evento.titulo,
+                        start: evento.dataInicio,
+                        end: evento.dataFim,
+                        color: '#4F5330'
+                    };
+                })
+            });
+            calendar.render();
+        });
+    </script>
 </body>
 </html>
