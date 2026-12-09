@@ -3,17 +3,236 @@
 
 // Estrutura centralizada de dados
 const database = {
-    utilizadores: [],
-    perfis: [],
-    eventos: [],
-    categorias: [],
-    localizacoes: [],
-    favoritos: [],
-    inscricoes: [],
-    itensInscricao: [],
-    pagamentos: [],
-    notificacoes: [],
-    logs: []
+  "utilizadores": [],
+  "perfis": [],
+  "eventos": [
+    {
+      "id": "9609e891-9ed5-4563-a347-7048a2e7eafa",
+      "titulo": "Festival Internacional de Música",
+      "descricao": "Festival que reúne artistas nacionais e internacionais com apresentações ao vivo, workshops e networking.",
+      "categoria": "Música",
+      "dataInicio": "2024-12-15",
+      "dataFim": "2024-12-17",
+      "horaInicio": "20:00",
+      "horaFim": "23:00",
+      "localizacao": "Maputo, Mozambique",
+      "imagens": [
+        "festival1.jpg",
+        "festival2.jpg",
+        "festival3.jpg"
+      ],
+      "preco": 500,
+      "lotes": [
+        {
+          "nome": "Lote Inicial",
+          "tipo": "Inteira",
+          "preco": 500,
+          "quantidade": 100,
+          "disponibilidade": 100,
+          "prazoVenda": "2024-12-10"
+        },
+        {
+          "nome": "Lote Final",
+          "tipo": "Inteira",
+          "preco": 700,
+          "quantidade": 50,
+          "disponibilidade": 50,
+          "prazoVenda": "2024-12-15"
+        }
+      ],
+      "inscricoes": {
+        "total": 0,
+        "disponivel": 0,
+        "valor": 0
+      },
+      "criadoEm": "2026-12-09T11:50:44.100Z",
+      "atualizadoEm": "2026-12-09T11:50:44.150Z"
+    },
+    {
+      "id": "7f8322fe-9612-469a-a221-babc809f5ffb",
+      "titulo": "Workshop de Design UX",
+      "descricao": "Workshop prático de design de experiência do usuário com metodologias modernas.",
+      "categoria": "Formação",
+      "dataInicio": "2024-12-20",
+      "dataFim": "2024-12-20",
+      "horaInicio": "09:00",
+      "horaFim": "18:00",
+      "localizacao": "Matola, Mozambique",
+      "imagens": [
+        "workshop1.jpg"
+      ],
+      "preco": 0,
+      "lotes": [
+        {
+          "nome": "Vagas Limitadas",
+          "tipo": "Inteira",
+          "preco": 0,
+          "quantidade": 30,
+          "disponibilidade": 30,
+          "prazoVenda": "2024-12-18"
+        }
+      ],
+      "inscricoes": {
+        "total": 0,
+        "disponivel": 0,
+        "valor": 0
+      },
+      "criadoEm": "2026-12-09T11:50:44.185Z",
+      "atualizadoEm": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "0e85d6e3-15c5-44f9-aa0f-67dbc4b8cb1c",
+      "titulo": "Copa Moçâmbia de Futebol",
+      "descricao": "Torneo de futebol entre equipes locais com transmissão ao vivo e área de alimentação.",
+      "categoria": "Desporto",
+      "dataInicio": "2024-12-25",
+      "dataFim": "2024-12-25",
+      "horaInicio": "14:00",
+      "horaFim": "18:00",
+      "localizacao": "Estádio do Maxaquene, Maputo",
+      "imagens": [
+        "futebol1.jpg",
+        "futebol2.jpg"
+      ],
+      "preco": 100,
+      "lotes": [
+        {
+          "nome": "Lote Único",
+          "tipo": "Inteira",
+          "preco": 100,
+          "quantidade": 200,
+          "disponibilidade": 200,
+          "prazoVenda": "2024-12-20"
+        }
+      ],
+      "inscricoes": {
+        "total": 0,
+        "disponivel": 0,
+        "valor": 0
+      },
+      "criadoEm": "2026-12-09T11:50:44.185Z",
+      "atualizadoEm": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "d9943ed9-15f9-42fa-899d-14bd66d86c19",
+      "titulo": "Feira de Artesanato Moçambicano",
+      "descricao": "Mostra e venda de artesanato tradicional moçambicano com artistas locais.",
+      "categoria": "Cultura",
+      "dataInicio": "2024-12-28",
+      "dataFim": "2024-12-30",
+      "horaInicio": "10:00",
+      "horaFim": "18:00",
+      "localizacao": "Parque da Costa do Sol, Maputo",
+      "imagens": [
+        "feira1.jpg",
+        "feira2.jpg",
+        "feira3.jpg"
+      ],
+      "preco": 0,
+      "lotes": [
+        {
+          "nome": "Entrada Gratuita",
+          "tipo": "Inteira",
+          "preco": 0,
+          "quantidade": 500,
+          "disponibilidade": 500,
+          "prazoVenda": "2024-12-27"
+        }
+      ],
+      "inscricoes": {
+        "total": 0,
+        "disponivel": 0,
+        "valor": 0
+      },
+      "criadoEm": "2026-12-09T11:50:44.185Z",
+      "atualizadoEm": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "8ca84b6b-ca87-4e82-8ad4-499a11f2b51e",
+      "titulo": "Encontro de Empreendedores",
+      "descricao": "Networking e conferências sobre empreendedorismo em Moçambique com palestrantes convidadas.",
+      "categoria": "Formação",
+      "dataInicio": "2025-01-10",
+      "dataFim": "2025-01-11",
+      "horaInicio": "09:00",
+      "horaFim": "17:00",
+      "localizacao": "Centro de Convenções, Maputo",
+      "imagens": [
+        "empreendedor1.jpg",
+        "empreendedor2.jpg"
+      ],
+      "preco": 250,
+      "lotes": [
+        {
+          "nome": "Lote Early",
+          "tipo": "Inteira",
+          "preco": 250,
+          "quantidade": 80,
+          "disponibilidade": 80,
+          "prazoVenda": "2024-12-20"
+        },
+        {
+          "nome": "Lote Normal",
+          "tipo": "Inteira",
+          "preco": 350,
+          "quantidade": 100,
+          "disponibilidade": 100,
+          "prazoVenda": "2025-01-05"
+        }
+      ],
+      "inscricoes": {
+        "total": 0,
+        "disponivel": 0,
+        "valor": 0
+      },
+      "criadoEm": "2026-12-09T11:50:44.185Z",
+      "atualizadoEm": "2026-12-09T11:50:44.185Z"
+    }
+  ],
+  "categorias": [],
+  "localizacoes": [],
+  "favoritos": [],
+  "inscricoes": [],
+  "itensInscricao": [],
+  "pagamentos": [],
+  "notificacoes": [],
+  "logs": [
+    {
+      "id": "cf467d76-40f4-45ed-9cbc-65fd6388961c",
+      "acao": "criar",
+      "modulo": "evento",
+      "registroId": "9609e891-9ed5-4563-a347-7048a2e7eafa",
+      "timestamp": "2026-12-09T11:50:44.150Z"
+    },
+    {
+      "id": "baeb8f19-a376-4ce9-9fb0-66f28122d26a",
+      "acao": "criar",
+      "modulo": "evento",
+      "registroId": "7f8322fe-9612-469a-a221-babc809f5ffb",
+      "timestamp": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "ff1ea1c8-f0ef-41e9-b660-f6a01f31b468",
+      "acao": "criar",
+      "modulo": "evento",
+      "registroId": "0e85d6e3-15c5-44f9-aa0f-67dbc4b8cb1c",
+      "timestamp": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "a6c75917-7cb4-465c-b66e-fc983f5b0b49",
+      "acao": "criar",
+      "modulo": "evento",
+      "registroId": "d9943ed9-15f9-42fa-899d-14bd66d86c19",
+      "timestamp": "2026-12-09T11:50:44.185Z"
+    },
+    {
+      "id": "c73adf0f-b537-45f6-b650-5b8d2b315d4f",
+      "acao": "criar",
+      "modulo": "evento",
+      "registroId": "8ca84b6b-ca87-4e82-8ad4-499a11f2b51e",
+      "timestamp": "2026-12-09T11:50:44.185Z"
+    }
+  ]
 };
 
 // Utilitários
