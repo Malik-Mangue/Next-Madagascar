@@ -243,4 +243,73 @@ document.addEventListener('DOMContentLoaded', () => {
             document.body.classList.remove('reduced-motion');
         }
     });
+
+    // Efeito: Menu que muda ao fazer scroll
+    const navbar = document.querySelector('.navbar-next');
+    if (navbar) {
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            // Mudar cor do menu ao fazer scroll
+            if (currentScroll > 100) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        });
+    }
+
+    // Efeito: Indicador deslizante entre abas/itens ativos
+    const indicador = document.querySelector('.indicador-deslizante');
+    if (indicador) {
+        const atualizarIndicador = (elementoAtivo) => {
+            const rect = elementoAtivo.getBoundingClientRect();
+            indicador.style.left = rect.left + rect.width / 2 - 10 + 'px';
+        };
+        
+        // Inicializar indicador
+        const primeiroItem = document.querySelector('.nav-link-next');
+        if (primeiroItem) {
+            atualizarIndicador(primeiroItem);
+        }
+        
+        // Atualizar ao clicar
+        document.querySelectorAll('.nav-link-next').forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(() => {
+                    atualizarIndicador(link);
+                }, 100);
+            });
+        });
+    }
+
+    // Efeito: Cartões em cascata ao fazer scroll
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const cardObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('card-entrada');
+                }, index * 100);
+                cardObserver.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.card-event').forEach(card => {
+        cardObserver.observe(card);
+    });
+
+    // Efeito: Entrada do texto do banner
+    const bannerTexto = document.querySelector('.hero-content');
+    if (bannerTexto) {
+        bannerTexto.style.animation = 'banner-texto 0.8s ease-out forwards';
+    }
 });

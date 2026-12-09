@@ -1303,3 +1303,145 @@ p {
         transition-duration: 0s !important;
     }
 }
+
+/* Esqueleto de carregamento (shimmer) */
+.skeleton {
+    background: linear-gradient(90deg, var(--bone) 25%, var(--cyan) 50%, var(--bone) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Contador animado */
+.counter {
+    counter-reset: number;
+}
+
+.counter::after {
+    content: counter(number);
+    animation: count-up 1s ease-out;
+}
+
+@keyframes count-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Números que contam (dashboard) */
+.number-count {
+    animation: number-count 1s ease-out forwards;
+}
+
+@keyframes number-count {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Barras que enchem */
+.bar-fill {
+    width: 0%;
+    animation: bar-fill 1s ease-out forwards;
+}
+
+@keyframes bar-fill {
+    to { width: var(--pct, 0%); }
+}
+
+/* Menu que muda ao fazer scroll */
+.navbar-scrolled {
+    background: var(--olive) !important;
+    padding: 0.5rem 1rem !important;
+}
+
+/* Indicador deslizante */
+.indicador-deslizante {
+    width: 20px;
+    height: 2px;
+    background: var(--cyan);
+    position: absolute;
+    bottom: 0;
+    transition: left 0.3s ease;
+}
+
+/* Cartões em cascata */
+.card-entrada {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: card-entrada 0.5s ease-out forwards;
+}
+
+@keyframes card-entrada {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Entrada do texto do banner */
+.banner-texto-entrada {
+    opacity: 0;
+    animation: banner-texto 0.8s ease-out forwards;
+}
+
+@keyframes banner-texto {
+    to { opacity: 1; }
+}
+
+/* Botão com estado "A processar…" */
+.btn-processing {
+    position: relative;
+    pointer-events: none;
+}
+
+.btn-processing::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top-color: var(--bone);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Favorito com pulsação */
+.favorito-ativo {
+    animation: pulsacao 0.5s ease-in-out infinite;
+}
+
+@keyframes pulsacao {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Contagem decrescente 15 minutos */
+.contador-15min {
+    position: relative;
+}
+
+.contador-15min::after {
+    content: '15:00';
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--olive);
+    color: var(--bone);
+    padding: 2px 5px;
+    border-radius: 2px;
+    font-size: 0.65rem;
+    animation: pulse-slow 2s infinite;
+}
+
+@keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
