@@ -1,7 +1,8 @@
 // Authentication Page Styles
 // Next Madagascar - Página de autenticação minimalista
 
-.auth-section max-width: 400px;
+.auth-section {
+    max-width: 400px;
     margin: 2rem auto;
     padding: 2rem;
     background: var(--bone);
