@@ -1,5 +1,5 @@
-// Authentication Page Styles
-// Next Madagascar - Página de autenticação minimalista
+/* Authentication Page Styles */
+/* Next Madagascar - Página de autenticação minimalista */
 
 .auth-section {
     max-width: 400px;
@@ -103,7 +103,7 @@
     text-decoration: underline;
 }
 
-// Responsivo
+/* Responsivo */
 @media (max-width: 480px) {
     .auth-section {
         margin: 1rem;

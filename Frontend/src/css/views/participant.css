@@ -1,5 +1,5 @@
-// Participant Area Styles
-// Next Madagascar - Área do participante
+/* Participant Area Styles */
+/* Next Madagascar - Área do participante */
 
 .participant-section {
     padding: 2rem 0;
@@ -34,7 +34,7 @@
     color: var(--olive);
 }
 
-// Favoritos
+/* Favoritos */
 .favoritos-vazios {
     text-align: center;
     padding: 3rem;
@@ -49,7 +49,7 @@
     margin: 0.5rem 0;
 }
 
-// Histórico de inscrições
+/* Histórico de inscrições */
 .historico-inscricoes {
     margin-top: 2rem;
 }
@@ -60,7 +60,7 @@
     color: #666;
 }
 
-// Processo de inscrição
+/* Processo de inscrição */
 .processo-inscricao {
     background: var(--bone);
     border-radius: 8px;
@@ -85,7 +85,7 @@
     color: var(--olive);
 }
 
-// Seleção de pagamento
+/* Seleção de pagamento */
 .selecao-pagamento {
     margin-top: 2rem;
 }
@@ -114,7 +114,7 @@
     margin-right: 0.5rem;
 }
 
-// Estado do pagamento
+/* Estado do pagamento */
 .estado-pagamento {
     margin-top: 1rem;
     padding: 0.75rem;

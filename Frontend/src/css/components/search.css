@@ -1,5 +1,5 @@
-// Search and Filters Component
-// Next Madagascar - Filters combináveis
+/* Search and Filters Component */
+/* Next Madagascar - Filters combináveis */
 
 .search-section {
     background: var(--bone);
@@ -41,7 +41,7 @@
     box-shadow: 0 0 0 2px var(--cyan-light);
 }
 
-// Filtros combináveis .filtro-chip {
+/* Filtros combináveis .filtro-chip { */
     display: inline-block;
     padding: 0.25rem 0.75rem;
     background: var(--cyan);
@@ -64,7 +64,7 @@
     color: var(--bone);
 }
 
-// Estados de inscrição
+/* Estados de inscrição */
 .estado-inscricao {
     display: inline-block;
     padding: 0.1rem 0.5rem;
@@ -81,14 +81,14 @@
     color: var(--olive);
 }
 
-// Resultados vazios
+/* Resultados vazios */
 .resultados-vazios {
     text-align: center;
     padding: 3rem;
     color: #666;
 }
 
-// Ordenação
+/* Ordenação */
 .ordenacao {
     margin-top: 1rem;
     display: flex;

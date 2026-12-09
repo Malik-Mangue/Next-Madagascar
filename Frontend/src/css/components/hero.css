@@ -1,5 +1,5 @@
-// Hero Section Component
-// Next Madagascar - Inspiration: Netflix visual discovery
+/* Hero Section Component */
+/* Next Madagascar - Inspiration: Netflix visual discovery */
 
 .hero-section {
     position: relative;
@@ -19,7 +19,7 @@
     display: block;
 }
 
-// Hero content overlay
+/* Hero content overlay */
 .hero-content {
     position: absolute;
     left: 0;
@@ -59,7 +59,7 @@
     transform: translateY(-2px);
 }
 
-// Hero info panel (top right)
+/* Hero info panel (top right) */
 .hero-info {
     position: absolute;
     top: 1rem;
@@ -84,7 +84,7 @@
     font-size: 1.1rem;
 }
 
-// Badges de categoria
+/* Badges de categoria */
 .badge-categoria {
     display: inline-block;
     padding: 0.25rem 0.5rem;

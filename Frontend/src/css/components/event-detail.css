@@ -1,5 +1,5 @@
-// Event Details Page Component
-// Next Madagascar - Two area layout (image left, info right)
+/* Event Details Page Component */
+/* Next Madagascar - Two area layout (image left, info right) */
 
 .event-detail-section {
     padding: 2rem 0;
@@ -59,7 +59,7 @@
     font-weight: 600;
 }
 
-// Info completa
+/* Info completa */
 .informacoes-completas {
     margin-top: 2rem;
 }
@@ -93,7 +93,7 @@
     color: #333;
 }
 
-// Botão de inscrição
+/* Botão de inscrição */
 .btn-inscricao {
     width: 100%;
     padding: 1rem;

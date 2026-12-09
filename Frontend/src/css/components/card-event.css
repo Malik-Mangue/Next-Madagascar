@@ -1,5 +1,5 @@
-// Event Card Component
-// Next Madagascar - Netflix-style card with hover effects
+/* Event Card Component */
+/* Next Madagascar - Netflix-style card with hover effects */
 
 .card-event {
     background: var(--bone);
@@ -66,7 +66,7 @@
     font-size: 0.8rem;
 }
 
-// Favorite button on card
+/* Favorite button on card */
 .fav-btn {
     position: absolute;
     top: 0.5rem;
@@ -95,7 +95,7 @@
     color: #EEE7D7;
 }
 
-// Price badge
+/* Price badge */
 .preco-badge {
     display: inline-block;
     padding: 0.15rem 0.5rem;

@@ -1,5 +1,5 @@
-// Horizontal Collections Component
-// Next Madagascar - Netflix-style horizontal navigation
+/* Horizontal Collections Component */
+/* Next Madagascar - Netflix-style horizontal navigation */
 
 .collections-section {
     padding: 2rem 0;
@@ -18,7 +18,7 @@
     border-bottom: 2px solid var(--olive);
 }
 
-// Desktop: arrow navigation
+/* Desktop: arrow navigation */
 .collection-arrow {
     position: absolute;
     top: 50%;
@@ -42,7 +42,7 @@
     color: var(--bone);
 }
 
-// Mobile: swipeable cards
+/* Mobile: swipeable cards */
 .card-event {
     background: var(--bone);
     border-radius: 8px;
@@ -100,7 +100,7 @@
     padding-bottom: 1rem;
 }
 
-// Mobile specific
+/* Mobile specific */
 @media (max-width: 768px) {
     .card-event {
         flex: 0 0 auto;

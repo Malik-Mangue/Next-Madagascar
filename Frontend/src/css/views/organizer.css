@@ -1,5 +1,5 @@
-// Organizer Area Styles
-// Next Madagascar - Área do organizador
+/* Organizer Area Styles */
+/* Next Madagascar - Área do organizador */
 
 .organizer-section {
     padding: 2rem 0;
@@ -25,7 +25,7 @@
     margin-bottom: 1rem;
 }
 
-// Formulário de criação de evento
+/* Formulário de criação de evento */
 .form-criar-evento {
     max-width: 1200px;
 }
@@ -43,7 +43,7 @@
     border-bottom: 2px solid var(--olive);
 }
 
-// Informações gerais
+/* Informações gerais */
 .info-geral {
     margin-bottom: 1.5rem;
 }
@@ -67,7 +67,7 @@
     resize: vertical;
 }
 
-// Data e horário
+/* Data e horário */
 .data-horario {
     margin-top: 1rem;
 }
@@ -93,7 +93,7 @@
     margin-left: 4%;
 }
 
-// Localização
+/* Localização */
 .localizacao {
     margin-top: 1rem;
 }
@@ -114,7 +114,7 @@
     font-size: 0.85rem;
 }
 
-// Inscrição
+/* Inscrição */
 .inscricao-form label {
     display: block;
     font-size: 0.85rem;
@@ -135,7 +135,7 @@
     resize: vertical;
 }
 
-// Bilhetes
+/* Bilhetes */
 .bilhete-form {
     margin-top: 1rem;
     padding-top: 1rem;
@@ -169,7 +169,7 @@
     font-size: 0.8rem;
 }
 
-// Gestão de categorias
+/* Gestão de categorias */
 .gestao-categorias .form-group {
     margin-bottom: 1rem;
 }
@@ -183,7 +183,7 @@
     font-size: 0.85rem;
 }
 
-// Moderação de eventos
+/* Moderação de eventos */
 .moderacao-eventos .btn-acao {
     padding: 0.5rem 1rem;
     border: none;
@@ -203,7 +203,7 @@
     color: #cc0000;
 }
 
-// Acompanhamento de vendas
+/* Acompanhamento de vendas */
 .acompanhamento-vendas {
     margin-top: 2rem;
 }
