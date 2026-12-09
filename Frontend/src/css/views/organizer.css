@@ -208,6 +208,49 @@
     margin-top: 2rem;
 }
 
+/* Custom utility classes */
+.form-control-next {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    background: var(--bone);
+    color: #333;
+}
+
+.custom-select-next {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 7a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1h-10a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1h-10a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1h-10a.5.5 0 0 1-.5-.5'/%3E%3C/svg%E2%80%9D");
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+    background-position-right 0.75rem center;
+    background-size: 16px 12px;
+}
+
+.form-check-input-next {
+    width: 1em;
+    height: 1em;
+    margin-right: 0.5rem;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.form-check-label-next {
+    font-size: 0.875rem;
+    color: #333;
+    cursor: pointer;
+}
+
+.form-link-next {
+    color: var(--olive);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
 .acompanhamento-vendas .venda {
     padding: 0.75rem;
     margin-bottom: 0.75rem;

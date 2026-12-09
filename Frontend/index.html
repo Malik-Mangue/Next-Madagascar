@@ -5,35 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Next Madagascar - Plataforma de Eventos Moçambique</title>
     <link rel="stylesheet" href="src/css/main.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css">
     <link rel="icon" href="public/favicon.ico">
 </head>
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
-        <div class="container">
-            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#inicio">Início</a>
+    <nav class="navbar-next">
+        <div class="container-next">
+            <a class="navbar-brand-next" href="#">NEXT MADAGASCAR</a>
+            <button class="btn-login-next" onclick="toggleNav()">☰</button>
+            <div class="collapse-nav-next" id="navbarNav">
+                <ul class="nav-list-next">
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="#inicio">Início</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#eventos">Eventos</a>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="#eventos">Eventos</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#pesquisa">Pesquisa</a>
-                    </li>
-                    <li class="nav-item">
-                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Login</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="btn btn-primary rounded-pill" style="background:#4F5330; border-color:#4F5330;">Cadastrar</button>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="#pesquisa">Pesquisa</a>
                     </li>
                 </ul>
             </div>
@@ -41,24 +31,22 @@
     </nav>
 
     <!-- Hero / Página Inicial -->
-    <section id="inicio" class="py-5">
+    <section id="inicio" class="hero-section">
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <div class="hero-section">
-                        <div class="hero-banner">
-                            <img src="public/img/evento-destaque.jpg" alt="Evento em destaque" class="hero-image">
-                            <div class="hero-content">
-                                <h1>Evento em Desteque</h1>
-                                <p>Descrição curta do evento</p>
-                                <a href="#" class="btn btn-primary">Ver evento</a>
-                                <a href="#" class="btn btn-outline-light">Guardar</a>
-                            </div>
-                            <div class="hero-info">
-                                <span class="data-destaque">15 de Dezembro</span>
-                                <span>Hora: 20:00</span>
-                                <span>Preço: Gratuito</span>
-                            </div>
+                    <div class="hero-banner">
+                        <img src="public/img/evento-destaque.jpg" alt="Evento em destaque" class="hero-image">
+                        <div class="hero-content">
+                            <h1>Evento em Destaque</h1>
+                            <p>Descrição curta do evento</p>
+                            <a href="#" class="btn btn-primary">Ver evento</a>
+                            <a href="#" class="btn btn-outline-light">Guardar</a>
+                        </div>
+                        <div class="hero-info">
+                            <span class="data-destaque">15 de Dezembro</span>
+                            <span>Hora: 20:00</span>
+                            <span>Preço: Gratuito</span>
                         </div>
                     </div>
                 </div>
@@ -67,11 +55,11 @@
     </section>
 
     <!-- Coleções Horizontais -->
-    <section id="eventos" class="py-5">
+    <section id="eventos" class="sections-section">
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 style="color: var(--olive); text-transform: uppercase; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--olive);">Eventos em Destaque</h2>
+                    <h2 class="section-title">Eventos em Destaque</h2>
                     <div class="collections-section">
                         
                         <!-- Eventos em destaque -->
@@ -147,18 +135,18 @@
     </section>
 
     <!-- Pesquisa e Filtros -->
-    <section id="pesquisa" class="py-5">
+    <section id="pesquisa" class="sections-section">
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 style="color: var(--olive); text-transform: uppercase; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--olive);">Pesquisa e Filtros</h2>
+                    <h2 class="section-title">Pesquisa e Filtros</h2>
                     
                     <!-- Formulário de filtros -->
                     <div class="search-section">
                         <form class="search-form" role="form">
                             <div class="form-group-filtro">
                                 <label for="provincia">Província</label>
-                                <select id="provincia" class="form-select">
+                                <select id="provincia" class="custom-select">
                                     <option value="">Todas províncias</option>
                                     <option value="Maputo">Maputo</option>
                                     <option value="Nampula">Nampula</option>
@@ -168,7 +156,7 @@
                             
                             <div class="form-group-filtro">
                                 <label for="categoria">Categoria</label>
-                                <select id="categoria" class="form-select">
+                                <select id="categoria" class="custom-select">
                                     <option value="">Todas categorias</option>
                                     <option value="Música">Música</option>
                                     <option value="Desporto">Desporto</option>
@@ -179,7 +167,7 @@
                             
                             <div class="form-group-filtro">
                                 <label for="gratuito">Gratuito ou pago</label>
-                                <select id="gratuito" class="form-select">
+                                <select id="gratuito" class="custom-select">
                                     <option value="">Todos</option>
                                     <option value="gratuito">Gratuito</option>
                                     <option value="pago">Pago</option>
@@ -188,14 +176,14 @@
                             
                             <div class="form-group-filtro">
                                 <label for="ordenacao">Ordenar por</label>
-                                <select id="ordenacao" class="form-select">
+                                <select id="ordenacao" class="custom-select">
                                     <option value="proximidade">Proximidade temporal</option>
                                     <option value="data">Data de criação</option>
                                     <option value="popularidade">Popularidade</option>
                                 </select>
                             </div>
                             
-                            <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Aplicar filtros</button>
+                            <button type="submit" class="btn-apply-filters" style="margin-top: 1rem;">Aplicar filtros</button>
                         </form>
                     </div>
                     
@@ -206,7 +194,7 @@
                     
                     <div id="resultado-vazio" class="resultado-vazios" style="display: none;">
                         Nenhum evento encontrado com os filtros aplicados.
-                        <button class="btn btn-outline-primary" onclick="limparFiltros()">Limpar filtros</button>
+                        <button class="btn-clear-filters" onclick="limparFiltros()">Limpar filtros</button>
                     </div>
                 </div>
             </div>
@@ -214,14 +202,13 @@
     </section>
 
     <!-- Rodapé -->
-    <footer class="py-4" style="background: var(--olive); color: var(--bone);">
-        <div class="container">
+    <footer class="footer-next">
+        <div class="container-next">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="https://code.jquery.com-3.7.1.min.js"></script>
     <script src="src/js/main.js"></script>
 </body>
 </html>

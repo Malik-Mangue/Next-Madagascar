@@ -9,22 +9,20 @@
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
-        <div class="container">
-            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Início</a>
+    <nav class="navbar-next">
+        <div class="container-next">
+            <a class="navbar-brand-next" href="#">NEXT MADAGASCAR</a>
+            <button class="btn-login-next" onclick="toggleNav()">☰</button>
+            <div class="collapse-nav-next" id="navbarNav">
+                <ul class="nav-list-next">
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="admin.html">Painel</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="users.html">Usuários</a>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="users.html">Usuários</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="events.html">Eventos</a>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="events.html">Eventos</a>
                     </li>
                 </ul>
             </div>
@@ -49,7 +47,7 @@
                             <div class="gestao-usuarios">
                                 <div class="form-group">
                                     <label>Buscar usuário</label>
-                                    <input type="text" class="form-control" placeholder="Nome ou e-mail">
+                                    <input type="text" class="form-control-next" placeholder="Nome ou e-mail">
                                 </div>
                                 <button class="btn btn-primary btn-sm" style="width: 100%; margin: 0.5rem 0;">Listar Usuários</button>
                             </div>
@@ -61,18 +59,18 @@
                             <div class="gestao-categorias">
                                 <div class="form-group">
                                     <label>Nova Categoria</label>
-                                    <input type="text" class="form-control" placeholder="Nome da categoria">
+                                    <input type="text" class="form-control-next" placeholder="Nome da categoria">
                                 </div>
                                 <button class="btn btn-outline-primary btn-sm" style="width: 100%; margin: 0.5rem 0;">Adicionar Categoria</button>
                             </div>
                         </div>
                         
-                        <!-- Moderação de Eventos -->
+                        <!-- Moderação de eventos -->
                         <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
                             <h2>Moderação de Eventos</h2>
                             <div class="mod-eventos">
-                                <button class="btn btn-editar btn-sm" style="width: 100%; margin: 0.25rem 0;">Eventos Pendentes</button>
-                                <button class="btn btn-rejeitar btn-sm" style="width: 100%; margin: 0.25rem 0;">Denúncias</button>
+                                <button class="btn btn-acao btn-editar" style="width: 100%; margin: 0.25rem 0;">Eventos Pendentes</button>
+                                <button class="btn btn-acao" style="width: 100%; margin: 0.25rem 0;">Denúncias</button>
                             </div>
                         </div>
                         
@@ -91,7 +89,7 @@
                             </div>
                         </div>
                         
-                        <!-- Consulta de Logs -->
+                        <!-- Consulta de logs -->
                         <div class="card" style="background: var(--bone); padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px; max-height: 400px; overflow-y: auto;">
                             <h2>Consulta de Logs</h2>
                             <div class="logs-consulta" id="logs-consulta">
@@ -119,8 +117,8 @@
         </div>
     </section>
 
-    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
-        <div class="container small">
+    <footer class="footer-next">
+        <div class="container-small">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
         </div>
     </footer>

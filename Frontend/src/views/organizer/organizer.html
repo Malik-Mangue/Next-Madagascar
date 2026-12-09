@@ -9,22 +9,20 @@
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
-        <div class="container">
-            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Início</a>
+    <nav class="navbar-next">
+        <div class="container-next">
+            <a class="navbar-brand-next" href="#">NEXT MADAGASCAR</a>
+            <button class="btn-login-next" onclick="toggleNav()">☰</button>
+            <div class="collapse-nav-next" id="navbarNav">
+                <ul class="nav-list-next">
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="index.html">Início</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="create-event.html">Criar Evento</a>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="create-event.html">Criar Evento</a>
                     </li>
-                    <li class="nav-item">
-                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Minha Conta</button>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="#">Minha Conta</a>
                     </li>
                 </ul>
             </div>
@@ -59,19 +57,19 @@
                             <div class="form-section">
                                 <h3>Informações Gerais</h3>
                                 
-                                <div class="info-geral">
+                                <div info-geral>
                                     <label for="titulo">Título do Evento</label>
-                                    <input type="text" id="titulo" class="form-control" placeholder="Nome do evento">
+                                    <input type="text" id="titulo" class="form-control-next" placeholder="Nome do evento">
                                 </div>
                                 
-                                <div class="info-geral">
+                                <div info-geral>
                                     <label for="descricao">Descrição</label>
-                                    <textarea id="descricao" class="form-control" rows="3" placeholder="Descrição do evento"></textarea>
+                                    <textarea id="descricao" class="form-control-next" rows="3" placeholder="Descrição do evento"></textarea>
                                 </div>
                                 
-                                <div class="info-geral">
+                                <div info-geral>
                                     <label for="categoria">Categoria</label>
-                                    <select id="categoria" class="form-select">
+                                    <select id="categoria" class="custom-select-next">
                                         <option value="">Selecione uma categoria</option>
                                         <option value="Música">Música</option>
                                         <option value="Desporto">Desporto</option>
@@ -87,18 +85,18 @@
                                 
                                 <div class="data-horario">
                                     <label for="data-inicio">Data de Início</label>
-                                    <input type="date" id="data-inicio" class="form-control">
+                                    <input type="date" id="data-inicio" class="form-control-next">
                                     
                                     <label for="data-fim">Data de Fim</label>
-                                    <input type="date" id="data-fim" class="form-control">
+                                    <input type="date" id="data-fim" class="form-control-next">
                                 </div>
                                 
                                 <div class="data-horario">
                                     <label for="hora-inicio">Hora de Início</label>
-                                    <input type="time" id="hora-inicio" class="form-control">
+                                    <input type="time" id="hora-inicio" class="form-control-next">
                                     
                                     <label for="hora-fim">Hora de Fim</label>
-                                    <input type="time" id="hora-fim" class="form-control">
+                                    <input type="time" id="hora-fim" class="form-control-next">
                                 </div>
                             </div>
                             
@@ -108,7 +106,7 @@
                                 
                                 <div class="localizacao">
                                     <label for="provincia">Província</label>
-                                    <select id="provincia" class="form-select">
+                                    <select id="provincia" class="custom-select-next">
                                         <option value="">Selecione a província</option>
                                         <option value="Maputo">Maputo</option>
                                         <option value="Nampula">Nampula</option>
@@ -116,13 +114,13 @@
                                     </select>
                                     
                                     <label for="cidade">Cidade ou Distrito</label>
-                                    <input type="text" id="cidade" class="form-control" placeholder="Cidade">
+                                    <input type="text" id="cidade" class="form-control-next" placeholder="Cidade">
                                     
                                     <label for="bairro">Bairro</label>
-                                    <input type="text" id="bairro" class="form-control" placeholder="Bairro">
+                                    <input type="text" id="bairro" class="form-control-next" placeholder="Bairro">
                                     
                                     <label for="local">Local do Evento</label>
-                                    <input type="text" id="local" class="form-control" placeholder="Ex: Centro de Convenções">
+                                    <input type="text" id="local" class="form-control-next" placeholder="Ex: Centro de Convenções">
                                 </div>
                             </div>
                             
@@ -133,17 +131,17 @@
                                 <div>
                                     <label>Evento gratuito ou pago</label>
                                     <div class="form-check">
-                                        <input class="form-check-input" type="radio" name="tipo-evento" id="gratuito" value="gratuito" checked>
-                                        <label class="form-check-label" for="gratuito">Gratuito</label>
+                                        <input class="form-check-input-next" type="radio" name="tipo-evento" id="gratuito" value="gratuito" checked>
+                                        <label class="form-check-label-next" for="gratuito">Gratuito</label>
                                     </div>
                                     <div class="form-check">
-                                        <input class="form-check-input" type="radio" name="tipo-evento" id="pago" value="pago">
-                                        <label class="form-check-label" for="pago">Pago</label>
+                                        <input class="form-check-input-next" type="radio" name="tipo-evento" id="pago" value="pago">
+                                        <label class="form-check-label-next" for="pago">Pago</label>
                                     </div>
                                 </div>
                                 
                                 <label for="periodo-inscricao">Período de Inscrição</label>
-                                <input type="text" id="periodo-inscricao" class="form-control" placeholder="Ex: De 01/11 a 15/12">
+                                <input type="text" id="periodo-inscricao" class="form-control-next" placeholder="Ex: De 01/11 a 15/12">
                             </div>
                             
                             <!-- Bilhetes -->
@@ -160,7 +158,7 @@
                                         </div>
                                         
                                         <label>Tipo</label>
-                                        <select class="form-select form-select-sm">
+                                        <select class="form-select-next form-select-sm">
                                             <option value="Inteira">Inteira</option>
                                             <option value="Meia">Meia</option>
                                         </select>
@@ -182,7 +180,7 @@
                                     </div>
                                 </div>
                                 
-                                <button type="button" class="btn btn-link" onclick="adicionarBilhete()">Adicionar Outro Bilhete</button>
+                                <button type="button" class="btn-link-next" onclick="adicionarBilhete()">Adicionar Outro Bilhete</button>
                             </div>
                         </form>
                     </div>
@@ -192,8 +190,8 @@
         </div>
     </section>
 
-    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
-        <div class="container small">
+    <footer class="footer-next">
+        <div class="container-small">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
         </div>
     </footer>

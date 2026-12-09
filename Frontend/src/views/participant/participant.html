@@ -9,22 +9,20 @@
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--olive);">
-        <div class="container">
-            <a class="navbar-brand" href="#">NEXT MADAGASCAR</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Início</a>
+    <nav class="navbar-next">
+        <div class="container-next">
+            <a class="navbar-brand-next" href="#">NEXT MADAGASCAR</a>
+            <button class="btn-login-next" onclick="toggleNav()">☰</button>
+            <div class="collapse-nav-next" id="navbarNav">
+                <ul class="nav-list-next">
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="index.html">Início</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="event-detail.html">Eventos</a>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="event-detail.html">Eventos</a>
                     </li>
-                    <li class="nav-item">
-                        <button class="btn btn-outline-light rounded-pill" style="border-color:#EEE7D7;">Perfil</button>
+                    <li class="nav-item-next">
+                        <a class="nav-link-next" href="#">Perfil</a>
                     </li>
                 </ul>
             </div>
@@ -50,7 +48,7 @@
                     <!-- Favoritos -->
                     <div>
                         <h3>Meus Favoritos</h3>
-                        <div class="favoritos-vazios" id="favoritos-vazios">
+                        <div id="favoritos-vazios" class="favoritos-vazios">
                             Ainda não tem eventos favoritos.
                         </div>
                         <ul class="favoritos-lista" id="favoritos-lista">
@@ -61,7 +59,7 @@
                     <!-- Histórico de Inscrições -->
                     <div>
                         <h3>Histórico de Inscrições</h3>
-                        <div class="historico-inscricao" id="historico-inscricao">
+                        <div id="historico-inscricao" class="historico-inscricoes">
                             <div class="historico-vazia">Não há inscrições anteriores.</div>
                         </div>
                     </div>
@@ -118,8 +116,8 @@
         </div>
     </section>
 
-    <footer class="py-3" style="background: var(--olive); color: var(--bone);">
-        <div class="container small">
+    <footer class="footer-next">
+        <div class="container-small">
             <p>&copy; 2024 Next Madagascar. Todos os direitos reservados.</p>
         </div>
     </footer>
