@@ -1,0 +1,85 @@
+// Core Variables - Official Color Palette
+:root {
+    --olive: #4F5330;      /* Cor principal da identidade */
+    --bone: #EEE7D7;       /* Background principal */
+    --cyan: #A7D8E8;       /* Cor de contraste e destaque */
+    --olive-dark: #3F4325;
+    --cyan-light: rgba(167, 216, 232, 0.1);
+}
+
+// Reset e Base
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: var(--bone);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--olive);
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+/* Botões estilizados */
+.btn-primary-custom {
+    background: var(--olive);
+    border-color: var(--olive);
+    color: #EEE7D7;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background: var(--olive-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    border: 2px solid var(--olive);
+    color: var(--olive);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background: var(--olive);
+    color: #EEE7D7;
+}
+
+/* Layout de containers */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Estados de hover para cards */
+.card-hover:hover {
+    transform: translateY(-4px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+// Responsividade
+@media (max-width: 768px) {
+    .navbar-toggler {
+        padding: 0.5rem;
+    }
+    
+    .hero-banner {
+        height: 300px;
+    }
+}

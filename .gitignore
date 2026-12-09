@@ -1,0 +1,13 @@
+# Temp files and credentials
+token.txt
+
+# OS generated files
+.DS_Store
+*.log
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
