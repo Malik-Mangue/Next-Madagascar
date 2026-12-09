@@ -2,6 +2,7 @@
 // Aprovado: todos os efeitos da lista (essenciais + muito úteis)
 // Restrições: máx. 2-3 efeitos simultâneos, durations 150-300ms,
 // apenas `transform` e `opacity`, `prefers-reduced-motion` support
+// All jQuery - no vanilla JS
 
 // ==== NProgress (loading bar) ====
 // Inicializado no main.js quando necessário
@@ -85,7 +86,7 @@
     });
 })(jQuery);
 
-// ==== Flatpickr (date picker, sem jQuery dependency heavy) ====
+// ==== Flatpickr (date picker) ====
 (function() {
     'use strict';
 
@@ -95,11 +96,11 @@
     if (typeof flatpickr === 'undefined') return;
 
     // Inicializar flatpickr nos inputs com data attribute
-    document.addEventListener('DOMContentLoaded', function() {
-        const dateInputs = document.querySelectorAll('input[data-flatpickr]');
+    $(document).ready(function() {
+        const dateInputs = $('input[data-flatpickr]');
 
-        dateInputs.forEach(input => {
-            flatpickr(input, {
+        dateInputs.each(function() {
+            flatpickr(this, {
                 dateFormat: 'd/m/Y',
                 allowInput: true,
                 disableMobile: true,
@@ -221,7 +222,7 @@
     if (typeof GLightbox === 'undefined') return;
 
     // Inicializar GLightbox nos links com data-glightbox
-    document.addEventListener('DOMContentLoaded', function() {
+    $(document).ready(function() {
         const lightbox = GLightbox({
             selector: '.glightbox',
             touchNavigation: true,
@@ -243,11 +244,11 @@
     // Verificar se SortableJS está disponível
     if (typeof Sortable === 'undefined') return;
 
-    document.addEventListener('DOMContentLoaded', function() {
-        const sortableElements = document.querySelectorAll('.sortable');
+    $(document).ready(function() {
+        const sortableElements = $('.sortable');
 
-        sortableElements.forEach(function(el) {
-            Sortable.create(el, {
+        sortableElements.each(function() {
+            Sortable.create(this, {
                 animation: 150,
                 handle: '.handle',
                 onEnd: function(event) {
@@ -255,7 +256,7 @@
                     const newOrder = [];
                     const items = event.to.children;
                     for (let i = 0; i < items.length; i++) {
-                        newOrder.push(items[i].getAttribute('data-id'));
+                        newOrder.push($(items[i]).data('id'));
                     }
                     console.log('Nova ordem de imagens:', newOrder);
                     // API call would go here
@@ -274,8 +275,8 @@
     // Verificar se Chart está disponível
     if (typeof Chart === 'undefined') return;
 
-    document.addEventListener('DOMContentLoaded', function() {
-        const ctx = document.querySelector('.sales-chart');
+    $(document).ready(function() {
+        const ctx = $('.sales-chart').get(0);
 
         if (ctx) {
             new Chart(ctx, {
@@ -322,8 +323,8 @@
     // Verificar se autoComplete está disponível
     if (typeof autoComplete === 'undefined') return;
 
-    document.addEventListener('DOMContentLoaded', function() {
-        const resultsBox = document.getElementById('search-results');
+    $(document).ready(function() {
+        const resultsBox = $('#search-results');
 
         autoComplete({
             selector: '#search-province',
@@ -364,19 +365,17 @@
     });
 })();
 
-// ==== NProgress inicialização no main.js ====
+// ==== NProgress reinicialização ====
 // Garantir que NProgress seja reiniciado ao navegar entre páginas hash
-document.addEventListener('DOMContentLoaded', function() {
+$(document).ready(function() {
     // Reiniciar NProgress ao clicar em links internos
-    document.querySelectorAll('a[href^="#"][href$!="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            if (typeof NProgress !== 'undefined') {
-                NProgress.start();
-                setTimeout(function() {
-                    NProgress.done();
-                }, 500);
-            }
-        });
+    $('a[href^="#"][href$!="#"]').on('click', function(e) {
+        if (typeof NProgress !== 'undefined') {
+            NProgress.start();
+            setTimeout(function() {
+                NProgress.done();
+            }, 500);
+        }
     });
 });
 

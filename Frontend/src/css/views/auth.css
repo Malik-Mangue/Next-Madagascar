@@ -81,26 +81,127 @@
     border: 1px solid #ddd;
     border-radius: 4px;
     font-size: 0.85rem;
-
 }
 
-.auth-card .opcoes {
+/* Formulário de Registro */
+.auth-form {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: var(--bone);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.auth-form-header {
     display: flex;
     justify-content: space-between;
-    margin-top: 1rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
 }
 
-.auth-card .opcoes .criar-conta {
-    font-size: 0.8rem;
+.auth-form-header h2 {
     color: var(--olive);
-    text-decoration: underline;
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.auth-form-close {
+    width: 24px;
+    height: 24px;
+    background: transparent;
+    border: none;
+    color: var(--olive);
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 0;
+}
+
+.auth-form-body {
+    margin-bottom: 1.5rem;
+}
+
+.form-group-tipo-conta {
+    margin-bottom: 1.5rem;
+}
+
+.form-group-tipo-conta label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.5rem;
+}
+
+.radio-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--bone);
+    border: 1px solid var(--olive);
+    border-radius: 4px;
     cursor: pointer;
 }
 
-.auth-card .opcoes .entrar {
-    font-size: 0.8rem;
-    color: #555;
-    text-decoration: underline;
+.radio-option input {
+    margin: 0;
+}
+
+.radio-option.ativo {
+    background: var(--olive);
+    color: var(--bone);
+    border-color: var(--olive);
+}
+
+.campo-e-mail {
+    margin-bottom: 1rem;
+}
+
+.campo-e-mail label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--olive);
+    margin-bottom: 0.25rem;
+}
+
+.campo-e-mail input {
+    width: 100%;
+    padding: 0.6rem;
+    background: var(--bone);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+#organizador-fields {
+    margin-top: 1rem;
+}
+
+.auth-form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.auth-form-actions .btn-secondary {
+    width: 100%;
+    padding: 0.875rem;
+    background: transparent;
+    border: 2px solid var(--olive);
+    color: var(--olive);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.auth-form-actions .btn-secondary:hover {
+    background: var(--olive);
+    color: var(--bone);
 }
 
 /* Responsivo */
