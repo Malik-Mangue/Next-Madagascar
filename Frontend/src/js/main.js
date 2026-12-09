@@ -218,4 +218,29 @@ window.nextMadagascar = {
 document.addEventListener('DOMContentLoaded', () => {
     console.log('Next Madagascar - Frontend inicializado');
     console.log('Dados em memória carregados:', Object.keys(database).length, 'categorias');
+
+    // Inicializar NProgress (loading bar)
+    if (typeof NProgress !== 'undefined') {
+        NProgress.set(0.2);
+        NProgress.start();
+    }
+
+    // Inicializar efeitos da Fase 2
+    window.nextMadagascarEfeitos.reinitNProgress();
+
+    // Verificar prefers-reduced-motion e desabilitar efeitos pesados se necessário
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (prefersReducedMotion.matches) {
+        // Desabilitar animações e efeitos pesados
+        document.body.classList.add('reduced-motion');
+    }
+
+    // Event listener para mudanças na preferência
+    prefersReducedMotion.addListener(media => {
+        if (media.matches) {
+            document.body.classList.add('reduced-motion');
+        } else {
+            document.body.classList.remove('reduced-motion');
+        }
+    });
 });

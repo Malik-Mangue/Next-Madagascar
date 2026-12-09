@@ -1293,3 +1293,13 @@ p {
         width: 150px;
     }
 }
+
+/* Reduced motion - desativar animações para usuários que solicitarem */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0s !important;
+        transition-duration: 0s !important;
+    }
+}
